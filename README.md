@@ -1,4 +1,4 @@
-<h1 align="center">Awesome Claude Plugins</h1>
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 <p align="center">
 <a href="https://platform.composio.dev?next_page=/settings/api-keys">
@@ -31,8 +31,6 @@
   </a>
 </p>
 </div>
-
-The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 > **Want plugins that do more than generate text?** The [connect-apps](./connect-apps) plugin lets Claude send emails, create issues, post to Slack, and take actions across 500+ apps.
 

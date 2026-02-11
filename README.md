@@ -130,6 +130,10 @@ Plugins can be shared across projects and teams, providing consistent tooling an
 - [documentation-generator](./documentation-generator) - Generate comprehensive documentation from code. READMEs, API docs, and guides.
 - [security-guidance](./security-guidance) - Security best practices and vulnerability detection. OWASP guidelines and secure coding.
 
+### Developer Productivity
+
+- [skill-bus](./skill-bus) - The skill for connecting skills. Wire context, conditions, and other skills into any skill invocation — declaratively, without modification. Zero dependencies.
+
 ## Getting Started
 
 ### Using Plugins

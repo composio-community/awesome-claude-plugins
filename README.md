@@ -124,6 +124,7 @@ Plugins can be shared across projects and teams, providing consistent tooling an
 
 - [perf](./perf) - Performance analysis and optimization. Identify bottlenecks and improve speed.
 - [audit-project](./audit-project) - Full project audit for code quality, dependencies, security, and best practices.
+- [Manifest](https://github.com/mnfst/manifest) - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
 
 ### Documentation & Security
 

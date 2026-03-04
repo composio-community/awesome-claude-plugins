@@ -43,7 +43,7 @@ The **[connect-apps](./connect-apps)** plugin lets Claude perform real actions -
 ### 1. Clone & Run
 
 ```bash
-git clone https://github.com/composio/awesome-claude-plugins.git
+git clone https://github.com/composiohq/awesome-claude-plugins.git
 cd awesome-claude-plugins
 claude --plugin-dir ./connect-apps
 ```
@@ -148,7 +148,7 @@ Plugins can be shared across projects and teams, providing consistent tooling an
 Clone the repo and run Claude with any plugin:
 
 ```bash
-git clone https://github.com/composio/awesome-claude-plugins.git
+git clone https://github.com/composiohq/awesome-claude-plugins.git
 cd awesome-claude-plugins
 claude --plugin-dir ./commit
 ```

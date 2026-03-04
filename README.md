@@ -1,7 +1,7 @@
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 <p align="center">
-<a href="https://platform.composio.dev?next_page=/settings/api-keys">
+<a href="https://platform.composio.dev/?utm_source=Github&utm_medium=Banner&utm_content=AwesomePlugins">
   <img width="1280" alt="Awesome Claude Plugins" src="./cover_image.png">
 </a>
 </p>

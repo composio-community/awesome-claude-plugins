@@ -1,7 +1,5 @@
-<h1 align="center">Awesome Claude Plugins</h1>
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-<p align="center">
-<a href="https://platform.composio.dev?next_page=/settings/api-keys">
   <img width="1280" alt="Awesome Claude Plugins" src="./cover_image.png">
 </a>
 </p>
@@ -32,8 +30,6 @@
 </p>
 </div>
 
-The code that builds this repository was written with AI tools. No model output is used as legal text.
-
 > **Want plugins that do more than generate text?** The [connect-apps](./connect-apps) plugin lets Claude send emails, create issues, post to Slack, and take actions across 500+ apps.
 
 ---
@@ -45,7 +41,7 @@ The **[connect-apps](./connect-apps)** plugin lets Claude perform real actions -
 ### 1. Clone & Run
 
 ```bash
-git clone https://github.com/composio/awesome-claude-plugins.git
+git clone https://github.com/composiohq/awesome-claude-plugins.git
 cd awesome-claude-plugins
 claude --plugin-dir ./connect-apps
 ```
@@ -56,7 +52,7 @@ claude --plugin-dir ./connect-apps
 /connect-apps:setup
 ```
 
-Paste your API key when asked. (Get a free key at [platform.composio.dev](https://platform.composio.dev?next_page=/settings/api-keys))
+Paste your API key when asked.
 
 ### 3. Try It
 
@@ -78,6 +74,7 @@ Ask Claude to send you a test email. If you receive it, Claude is now connected 
   - [DevOps & Performance](#devops--performance)
   - [Documentation & Security](#documentation--security)
   - [Developer Productivity](#developer-productivity)
+  - [Companion & Personality](#companion--personality)
 - [Getting Started](#getting-started)
 - [Contributing](#contributing)
 - [Resources](#resources)
@@ -127,11 +124,31 @@ Plugins can be shared across projects and teams, providing consistent tooling an
 - [perf](./perf) - Performance analysis and optimization. Identify bottlenecks and improve speed.
 - [audit-project](./audit-project) - Full project audit for code quality, dependencies, security, and best practices.
 - [MyVibe](https://www.myvibe.so) - Instant deployment to live URLs with `/myvibe:publish`.
+- [aws-cost-saver](https://github.com/prajapatimehul/aws-cost-saver) - Automated AWS cost optimization with 173 checks across EC2, RDS, S3, Lambda, and more. ML-powered recommendations and real pricing from AWS API.
+- [Manifest](https://github.com/mnfst/manifest) - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
 
 ### Documentation & Security
 
 - [documentation-generator](./documentation-generator) - Generate comprehensive documentation from code. READMEs, API docs, and guides.
 - [security-guidance](./security-guidance) - Security best practices and vulnerability detection. OWASP guidelines and secure coding.
+- [security-sweep](https://github.com/Onome-AJ/security-sweep-plugin) - Comprehensive security scanner covering OWASP Top 10 (2025), Mobile Top 10 (2024), and LLM Top 10 (2025). Scans for hardcoded secrets, injection flaws, auth issues, misconfigurations, and AI-specific vulnerabilities.
+
+### Developer Productivity
+
+- [CCHub](https://github.com/Moresl/cchub) - Desktop app for managing the Claude Code ecosystem — MCP marketplace, config profiles, skills & plugins browser, workflow templates, security audit. Built with Tauri v2 + React + Rust.
+
+- [skill-bus](./skill-bus) - The skill for connecting skills. Wire context, conditions, and other skills into any skill invocation — declaratively, without modification. Zero dependencies.
+- [context-mode](https://github.com/mksglu/claude-context-mode) - Process large outputs in sandboxed subprocesses, keeping only summaries in the context window. 98% context savings across 21 benchmarked scenarios.
+- [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
+- [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
+
+### Companion & Personality
+
+- Mood shifts automatically on tool success/failure. Extensible — other plugins can layer traits and lore via `"x-familiarExtensions"` in their `plugin.json`.
+
+### Image Generation
+
+- [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 
 ## Getting Started
 
@@ -140,7 +157,7 @@ Plugins can be shared across projects and teams, providing consistent tooling an
 Clone the repo and run Claude with any plugin:
 
 ```bash
-git clone https://github.com/composio/awesome-claude-plugins.git
+git clone https://github.com/composiohq/awesome-claude-plugins.git
 cd awesome-claude-plugins
 claude --plugin-dir ./commit
 ```

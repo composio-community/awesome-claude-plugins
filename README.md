@@ -107,6 +107,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [artifacts-builder](./artifacts-builder) - Suite of tools for creating elaborate, multi-component HTML artifacts using React, Tailwind CSS, and shadcn/ui.
 - [theme-factory](./theme-factory) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
+- [design-foundation](./design-foundation) - 54 themed SwiftUI components and 8 theme presets for iOS/macOS/visionOS, plus slash commands to scaffold screens, look up components, apply themes, and audit code against DesignFoundation.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.
 

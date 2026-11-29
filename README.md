@@ -99,6 +99,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Integrations
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
+- [dealport](https://github.com/Dealport-HQ/dealport) - Claude Code plugin, workflow skill, CLI (`npx dealport`), Python/TS SDKs, and Streamable HTTP MCP server (`https://app.dealport.com/api/mcp`) for cited US private company (`28M+`), `50-state` property parcel, primary public-filing, and verified human principal records, with `$0.00` market sizing. ([Website](https://dealport.com))
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
 
 ### Frontend & Design

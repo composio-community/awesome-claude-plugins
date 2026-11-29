@@ -1,0 +1,11 @@
+{
+  "name": "design-foundation",
+  "description": "54 themed SwiftUI components and 8 theme presets for iOS/macOS/visionOS, plus slash commands to scaffold screens, look up components, apply themes, and audit code against DesignFoundation.",
+  "author": { "name": "NerdSnipe Inc" },
+  "homepage": "https://nerdsnipe-inc.github.io/design-foundation/",
+  "repository": "https://github.com/NerdSnipe-Inc/design-foundation",
+  "license": "MIT",
+  "version": "1.9.0",
+  "keywords": ["swiftui", "ios", "macos", "visionos", "design-system", "swift"],
+  "skills": "./skills/"
+}

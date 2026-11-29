@@ -5,6 +5,13 @@
   "repository": "https://github.com/composio/awesome-claude-plugins",
   "plugins": [
     {
+      "name": "design-foundation",
+      "category": "frontend",
+      "description": "54 themed SwiftUI components and 8 theme presets for iOS/macOS/visionOS, plus slash commands to scaffold screens, look up components, apply themes, and audit code against DesignFoundation",
+      "author": "NerdSnipe Inc",
+      "tags": ["swiftui", "ios", "macos", "visionos", "design-system", "swift"]
+    },
+    {
       "name": "connect-apps",
       "category": "integrations",
       "description": "Connect Claude to 500+ apps - Gmail, Slack, GitHub, Notion, and more",

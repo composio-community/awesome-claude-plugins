@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [Memroot](https://github.com/memroot/plugins) - One engineering memory shared by Claude Code, Codex, Grok and Antigravity CLI, owned by you and your team. Hooks remind the agent to check Memroot before a task and to save decisions, fixes and conventions with evidence as it works. Install with `npx memroot setup`. ([Website](https://memroot.dev))
 
 ### Backend & Architecture
 

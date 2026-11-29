@@ -169,6 +169,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Image and Video Generation
 
+- [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) - Official Claude Code plugin for Kling AI’s hosted OAuth MCP. Generate images and videos with the Global Kling account; available models depend on account access.
+- [Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn) - Official Claude Code plugin for Kling AI’s China hosted OAuth MCP. Generate images and videos with the China Kling account; account credits and tasks are separate from Global.
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 - [taisly-agent-kit](https://github.com/taisly/agent) - Claude Code plugin, skill, SDK, CLI, and MCP server for publishing short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly.
 

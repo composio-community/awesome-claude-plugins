@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [ai-science-tracker](https://github.com/marcello-pichini/ai-science-tracker) - Search an open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level, plus open research problems and a vulnerability dataset. Install with `/plugin marketplace add marcello-pichini/ai-science-tracker`; also available as a free read-only remote MCP server.
 
 ### Frontend & Design
 

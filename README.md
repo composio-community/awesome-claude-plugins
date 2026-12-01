@@ -136,6 +136,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [mcp-builder](./mcp-builder) - Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs.
 - [agent-sdk-dev](./agent-sdk-dev) - Claude Agent SDK development helper for building custom AI agents.
 - [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
+- [Batuta](https://github.com/giovani-junior-dev/batuta) - Claude Code plans and approves while a team of agents on Antigravity CLI or OpenCode builds in parallel git worktrees, reviews against the SPEC, tests in a real browser with Playwright and documents. Nothing merges without review. Includes a browser Studio, away mode and quota fallback.
 
 ### DevOps & Performance
 

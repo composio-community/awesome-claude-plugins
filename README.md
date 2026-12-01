@@ -172,6 +172,10 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 - [taisly-agent-kit](https://github.com/taisly/agent) - Claude Code plugin, skill, SDK, CLI, and MCP server for publishing short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly.
 
+### Education & Study
+
+- [anki-autocloze](https://github.com/glombana/anki-autocloze) - Generate Anki cloze cards from your own study sources, add figures and tables to them, and proof the deck through the AnkiConnect add-on, with backups before every write.
+
 ## Getting Started
 
 ### Using Plugins

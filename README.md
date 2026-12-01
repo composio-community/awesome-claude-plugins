@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [NeoCore](https://github.com/VincentPorquet777/neocore) - One local long-term memory shared by Claude Code, Codex, Cursor and Hermes. Hooks save each turn and recall the few relevant lines before every prompt, verbatim and dated, with zero LLM calls at recall. Apache-2.0. ([Website](https://aiforge.uk/neocore/))
 
 ### Backend & Architecture
 

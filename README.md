@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [memoryvault-lite](https://github.com/taberfin/memoryvault-lite) - Long-term memory in a plain Markdown folder (works as an Obsidian vault). One SessionStart hook loads your rules, a project overview and the latest session notes, also after compaction. No database, no network access.
 
 ### Backend & Architecture
 

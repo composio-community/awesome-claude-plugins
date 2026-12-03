@@ -99,6 +99,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Integrations
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
+- [global-database](https://github.com/global-database/mcp-server) - Company data from 400+ official registries: company search and verification, KYB ownership (officers, shareholders, beneficial owners), filed financials and B2B prospecting through a hosted MCP server with OAuth, plus due diligence, company snapshot and prospect list skills.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
 
 ### Frontend & Design

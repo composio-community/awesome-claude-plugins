@@ -100,6 +100,9 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [crossref-doi-scholarly-metadata-mcp](https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp) - Keyless remote MCP server for the live Crossref REST API covering DOI resolution, scholarly works search, journal metadata, and research funder lookup.
+- [us-treasury-fiscal-data-mcp](https://github.com/theluckystrike/us-treasury-fiscal-data-mcp) - Keyless remote MCP server for the U.S. Treasury Fiscal Data API covering national debt, interest rates, exchange rates, federal revenue and outlays, and Treasury auctions.
+- [usaspending-federal-contracts-grants-mcp](https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp) - Keyless remote MCP server for USAspending.gov API v2 covering federal contracts, grants, agency budgets, top recipients, and NAICS spending.
 
 ### Frontend & Design
 

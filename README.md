@@ -162,6 +162,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 - [agntk](https://github.com/Phoenixrr2113/agntk) - Zero-config AI agent CLI with persistent named agents, 20+ built-in tools, and hardware-aware local model selection.
 - [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
+- [pencils-down](https://github.com/jamiemitchellconsultants/pencils-down) - Spec-driven feature delivery with a human in the loop. `/init-repo` installs five persona skills (vision, behaviours, architecture, build, acceptance) and a required CI check that blocks each phase until a person has accepted the one before it. The agent stops at every phase boundary and build increment. The skills also work in Codex, opencode and Kiro. ([Website](https://jamiemitchellconsultants.github.io/pencils-down/))
 
 ### Companion & Personality
 

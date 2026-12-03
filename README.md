@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [Vestige](https://github.com/samvallad33/vestige) - Stops Claude Code from forgetting yesterday's architecture decisions or running destructive commands. Local-first Rust MCP plugin with pre-execution guardrails, signed audit logs, and zero-vector cross-session memory.
 
 ### Backend & Architecture
 

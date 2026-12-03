@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [ChordSI](https://github.com/tuantqse90/chordsi) - Plugin marketplace of web3 skills by Chord, one plugin per category: token safety checks, wallet PnL, smart money, approval and scam checks, market data, and swaps prepared as unsigned transactions the user's own wallet signs. `/plugin marketplace add tuantqse90/chordsi`
 
 ### Frontend & Design
 

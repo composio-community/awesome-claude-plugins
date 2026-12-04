@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [Memoreal](https://github.com/kolivritech/memoreal-mcp) - Deterministic long-term memory and polyglot code intelligence plugin and MCP server for Claude Code and 16 other AI coding harnesses. Ships lifecycle hooks, 32 MCP tools (cross-session recall, call trees, blast-radius impact, dead code, test gaps), and worktree-aware namespaces. ([Website](https://memoreal.kolivri.com))
 
 ### Backend & Architecture
 

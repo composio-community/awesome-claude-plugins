@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [AskOnce](https://askonce.xyz) - Shares context between Claude Code and Codex on Windows. A plugin in each tool records each turn locally, and a new chat in the other tool starts with a short, secret-scanned brief of that work: goal, recent asks, files changed, commands, tests and next steps. ([Docs](https://askonce.xyz/doc))
 
 ### Backend & Architecture
 

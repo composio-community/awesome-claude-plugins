@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [rankwise](https://github.com/0xrome/rankwise-plugin) - Rankwise plugin: one remote MCP server plus four skills (get started, content plan, AI visibility audit, share of voice) to rank on Google and get cited by ChatGPT, from your chat. ([Website](https://tryrankwise.com))
 
 ### Frontend & Design
 

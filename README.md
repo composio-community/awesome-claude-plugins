@@ -166,6 +166,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Companion & Personality
 
 - [claude-familiar](https://github.com/yaniv-golan/claude-familiar) - Enhance Claude Code's `/buddy` companion with personality, mood, lore, and interactive commands (fortune, roast, haiku, focus timer). Mood shifts automatically on tool success/failure. Extensible — other plugins can layer traits and lore via `"x-familiarExtensions"` in their `plugin.json`.
+- [Ada's Achievements](https://github.com/fatgeek/ada-achievements-claude) - 50 video-game-style achievements for Claude Code, with a badge of Ada for each unlock and a trophy case at `/achievements`. Uses hooks and a slash command; progress is stored locally. ([Website](https://fatgeek.github.io/ada-achievements-claude/))
 
 ### Image and Video Generation
 

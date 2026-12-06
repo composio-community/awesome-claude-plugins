@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [somnia](https://github.com/Cliping2077/somnia) - Local-first sleep-stage long-term memory: consolidates idle sessions into scoped, quote-verified memories with a cited Dream Journal and restorable snapshots. Install with `/plugin marketplace add Cliping2077/somnia`.
 
 ### Backend & Architecture
 

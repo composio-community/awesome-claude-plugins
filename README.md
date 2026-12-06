@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [coldmemory](https://github.com/ColdStack-dev/coldstack) - Apache-2.0 local-first memory plugin and stdio MCP server (234 schema tokens in `--tools memory_ask` mode, pure Python stdlib with zero runtime dependencies). Returns live disk-verified `file:line` quotes from Markdown vaults, repos, and Claude Code/Codex sessions, preserves updated decisions across compactions, redacts secrets on ingest, and forgets deleted files on the next query. ([PyPI](https://pypi.org/project/coldmemory/))
 
 ### Backend & Architecture
 

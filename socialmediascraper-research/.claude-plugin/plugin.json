@@ -1,0 +1,19 @@
+{
+  "name": "socialmediascraper-research",
+  "version": "1.1.0",
+  "description": "20 MIT social media research skills. Installation is free; data operations require customer OAuth/API keys and prepaid API balance. No paid end-to-end runtime testing is claimed.",
+  "author": {
+    "name": "SocialMediaScraper",
+    "url": "https://socialmediascraper.org/"
+  },
+  "homepage": "https://socialmediascraper.org/",
+  "repository": "https://github.com/aistudio12/socialmediascraper-skills",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "research",
+    "scraping",
+    "creator-research"
+  ],
+  "skills": "./skills/"
+}

@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [VerdictUI](https://github.com/vohux-dev/verdictui-plugin) - Deterministic SwiftUI, AppKit, live macOS Accessibility, and web UI verification plugin (30 MCP tools, skill, and rules) that replaces screenshot-wait-click loops with settled semantic trees and cited `PASS`/`FAIL` verdicts. ([Website](https://vohux.com/verdictui))
 
 ### Agent Memory
 

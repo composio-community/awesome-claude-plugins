@@ -100,6 +100,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [fresh-web](https://github.com/Vobank/fresh-web) - Web search and page/PDF reading without API keys: several search engines with fallback, research with dated citations, claim checks and package vulnerability lookups. Python standard library only.
+- [arms](https://github.com/Vobank/claude-arms) - Lets Claude Code use Windows apps (screenshots, mouse, keyboard, UI Automation) inside Windows Sandbox or a VM, so your own desktop stays yours. Fail-safe corner, rate limits, audit log.
 
 ### Frontend & Design
 
@@ -162,6 +164,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 - [agntk](https://github.com/Phoenixrr2113/agntk) - Zero-config AI agent CLI with persistent named agents, 20+ built-in tools, and hardware-aware local model selection.
 - [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
+- [autopilot](https://github.com/Vobank/claude-code-autopilot) - Keeps Claude Code working on a project until you switch it off: architecture first, every change checked with real tests, independent review rounds, and it pauses on its own near your subscription limits. Comes with a status panel and a phone app.
+- [wake](https://github.com/Vobank/vobank-wake) - Turns your Windows PC on from anywhere so you can get back to Claude Code: Wake-on-LAN through your router or a small relay, Remote Desktop only over Tailscale.
 
 ### Companion & Personality
 

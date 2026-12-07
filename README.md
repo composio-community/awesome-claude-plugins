@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [ai-teammates](https://github.com/Teammates-AI/ai-teammates) - Official Teammates.ai Claude Code plugin and OAuth 2.1 remote MCP connector for autonomous AI teammates across customer support (Raya), B2B sales (Adam), recruiting (Sara), full-stack websites (AI Engineer), and executive planning (AI Co-Founder).
 
 ### Frontend & Design
 

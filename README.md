@@ -121,6 +121,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Code Quality & Testing
 
 - [AgentLint](https://github.com/0xmariowu/AgentLint) - Lint your repo for AI agent compatibility. 33 evidence-backed checks across 5 dimensions. Claude Code plugin.
+- [Genesis EDD](https://github.com/GenesisAgentInfra/genesis-edd) - Spec- and eval-driven development plugin for Claude Code and Codex. Turns OpenSpec scenarios into runnable acceptance tests with before/after baseline comparisons, fresh-context counterexample checks, and a lightweight Git-only Direct Path.
 - [code-review](./code-review) - Comprehensive code review with best practices, patterns, and improvement suggestions.
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.

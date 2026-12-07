@@ -151,7 +151,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [security-guidance](./security-guidance) - Security best practices and vulnerability detection. OWASP guidelines and secure coding.
 - [security-sweep](https://github.com/Onome-AJ/security-sweep-plugin) - Comprehensive security scanner covering OWASP Top 10 (2025), Mobile Top 10 (2024), and LLM Top 10 (2025). Scans for hardcoded secrets, injection flaws, auth issues, misconfigurations, and AI-specific vulnerabilities.
 - [asqav-claude-code](https://github.com/jagmarques/asqav-claude-code) - Signs a tamper-evident Asqav receipt at the end of each Claude Code session: files edited (content hashes before/after), commands run (hashed), and git context. Verifiable by anyone at asqav.com/verify.
-- [ndi-pdpl-skills](https://github.com/GoavaTech/ndi-pdpl-skills) - Plugin marketplace with two plugins (ndi, pdpl) and six skills for Saudi data governance: SDAIA National Data Index v2.0 evidence checks, evidence plans and gap assessments, and PDPL records of processing, breach triage and impact assessments. Arabic and English, Markdown only, CC BY 4.0.
+- [ndi-pdpl-skills](https://github.com/GoavaTech/ndi-pdpl-skills) - Plugin marketplace with two plugins (saudi-ndi, saudi-pdpl) and six skills for Saudi data governance: SDAIA National Data Index v2.0 evidence checks, evidence plans and gap assessments, and PDPL records of processing, breach triage and impact assessments. Arabic and English, Markdown only, CC BY 4.0.
 
 ### Developer Productivity
 

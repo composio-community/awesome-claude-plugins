@@ -120,6 +120,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Code Quality & Testing
 
+- [AdaptOrch](https://github.com/dmae97/adaptorch-claude-plugin) - Hosted MCP client and usage skill for Claude Code: DAG routing, multi-model synthesis, and verifiable execution receipts before merge. Free tier includes 30 Zero-Source local receipts/mo. ([Website](https://adaptorch.com))
 - [AgentLint](https://github.com/0xmariowu/AgentLint) - Lint your repo for AI agent compatibility. 33 evidence-backed checks across 5 dimensions. Claude Code plugin.
 - [code-review](./code-review) - Comprehensive code review with best practices, patterns, and improvement suggestions.
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.

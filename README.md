@@ -175,7 +175,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Marketing & Content
 
-- [social-media-skills](https://github.com/Distinctfulhq/social-media-skills) - Six skills that research social posts from creator outliers, customer questions, newsletters, and weekly results. Install with `/plugin install social-media-skills --marketplace Distinctfulhq/social-media-skills`.
+- [social-media-skills](https://github.com/Distinctfulhq/social-media-skills) - Eleven skills that research social posts from creator outliers, rising videos, comments, customer questions, newsletters, and your own results. Install with `/plugin install social-media-skills --marketplace Distinctfulhq/social-media-skills`.
 
 ## Getting Started
 

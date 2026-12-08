@@ -109,6 +109,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.
+- [mostra](https://github.com/mostra-dev/mostra-plugin) - Gives Claude Code a frontend: it builds a React page (a form, an approval, a dashboard), shares a link people answer with no account, and gets their answers back as data, waiting for everyone if needed. Skill plus local and remote MCP server; Apache-2.0. ([Website](https://mostradev.com))
 
 ### Git & Version Control
 

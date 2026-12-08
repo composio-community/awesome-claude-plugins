@@ -136,6 +136,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [mcp-builder](./mcp-builder) - Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs.
 - [agent-sdk-dev](./agent-sdk-dev) - Claude Agent SDK development helper for building custom AI agents.
 - [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
+- [orchestra-harness](https://github.com/KoJiHyeok/orchestra-harness) - Sets a project up as a file-based agent loop: interview, plan and role assignment once, then repeated laps where one queued task is made by one agent, verified by another (`VERDICT: PASS | FIX | BLOCK`), logged, and followed by the next task. Includes a cron-ready runner with a lock and time limit, and a hook that blocks `git add -A` without an explicit repository path. Skills are written in Korean, with an English summary README.
 
 ### DevOps & Performance
 

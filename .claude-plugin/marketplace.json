@@ -249,6 +249,16 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "skill-bus",
+      "source": "./skill-bus",
+      "description": "Wire context, conditions, and other skills into any skill invocation without modifying it",
+      "category": "productivity",
+      "tags": ["skills", "hooks", "context", "middleware"],
+      "author": {
+        "name": "Joey Nguyen"
+      }
     }
   ]
 }

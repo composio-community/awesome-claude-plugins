@@ -2,7 +2,7 @@
   "name": "Claude Code Plugin Marketplace",
   "version": "1.0.0",
   "description": "A curated marketplace of production-ready plugins for Claude Code",
-  "repository": "https://github.com/composio/awesome-claude-plugins",
+  "repository": "https://github.com/composio-community/awesome-claude-plugins",
   "plugins": [
     {
       "name": "connect-apps",
@@ -171,6 +171,13 @@
       "description": "Analyze coding patterns and get personalized learning resources",
       "author": "Composio",
       "tags": ["productivity", "learning", "growth", "analytics"]
+    },
+    {
+      "name": "skill-bus",
+      "category": "productivity",
+      "description": "Wire context, conditions, and other skills into any skill invocation without modifying it",
+      "author": "Joey Nguyen",
+      "tags": ["skills", "hooks", "context", "middleware"]
     }
   ],
   "categories": [

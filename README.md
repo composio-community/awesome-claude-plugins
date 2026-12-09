@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [keyless-ai](https://github.com/RICK-ORPHEN/keyless-ai-mcp) - Call OpenAI, Gemini, GitHub, Supabase, Stripe, Slack and more through one Keyless key. Provider keys stay in the vault; every call is checked against policy and budget, and logged. Remote MCP + usage skill. ([Website](https://www.keyless-ai.com/?utm_source=claude-plugin&utm_medium=directory&utm_campaign=composio-awesome-claude-plugins))
 
 ### Frontend & Design
 

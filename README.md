@@ -109,6 +109,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.
+- [swiftui-guided-design](https://github.com/zbkkkkz/swiftui-guided-design) - Approval-gated SwiftUI design workflow: rendered proposals, builds only approved items, pixel-diffs frozen screens. Claude Code plugin.
 
 ### Git & Version Control
 

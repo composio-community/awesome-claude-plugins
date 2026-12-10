@@ -11,6 +11,21 @@
   },
   "plugins": [
     {
+      "name": "podhoc",
+      "source": "./podhoc",
+      "description": "Generate private, personalized podcasts from source material through Podhoc MCP.",
+      "category": "integrations",
+      "tags": [
+        "mcp",
+        "audio",
+        "podcasts",
+        "research"
+      ],
+      "author": {
+        "name": "Nexo Apex"
+      }
+    },
+    {
       "name": "connect-apps",
       "source": "./connect-apps",
       "description": "Connect Claude to 500+ apps - Gmail, Slack, GitHub, Notion, and more",

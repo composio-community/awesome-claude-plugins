@@ -1,0 +1,9 @@
+{
+  "podhoc": {
+    "type": "http",
+    "url": "https://api-ext.podhoc.com/v1/mcp",
+    "headers": {
+      "X-Api-Key": "${PODHOC_API_KEY}"
+    }
+  }
+}

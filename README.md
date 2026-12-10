@@ -106,7 +106,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [frontend-design](./frontend-design) - Create distinctive, production-grade interfaces. Avoids generic "AI slop" with bold typography, unique color palettes, and creative layouts.
 - [artifacts-builder](./artifacts-builder) - Suite of tools for creating elaborate, multi-component HTML artifacts using React, Tailwind CSS, and shadcn/ui.
 - [theme-factory](./theme-factory) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
-- - [customer-theme](https://github.com/mauroboffardi-vi/claude-customer-theme) - Themes each project folder in Claude Desktop from a company's domain: its logo, a light palette from its brand colors, and an animated backdrop of what it makes that gets busier as the context fills.
+- [customer-theme](https://github.com/mauroboffardi-vi/claude-customer-theme) - Themes each project folder in Claude Desktop from a company's domain: its logo, a light palette from its brand colors, and an animated backdrop of what it makes that gets busier as the context fills.
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.

@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [koalafix](https://github.com/KoalaFix/koalafix-connect) - Hosted team memory for AI agents. Recalls what the team already knows, with who checked each fact and when, and shows who is working on what. Remote MCP server with OAuth sign-in. ([Website](https://www.koalafix.com))
 
 ### Backend & Architecture
 

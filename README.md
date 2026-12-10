@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [spheron](https://github.com/spheronai/spheron-mcp) - Rent GPUs from Claude Code: find GPU offers, launch, stop and terminate GPU VMs on the Spheron GPU cloud, and run commands and jobs on them, within a spend limit set at sign-in. Hosted MCP server with OAuth, no API key.
 
 ### Frontend & Design
 

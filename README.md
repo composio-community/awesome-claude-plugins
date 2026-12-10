@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [jade](https://github.com/YashvanthSankar/jade-plugin) - Starts each Claude Code session briefed with the task's checkpoint, decisions and relevant rules from Jade, within a token budget, and captures progress, files and checkpoints automatically. Secrets are redacted and transcripts stay on the machine. ([Website](https://jade.yup.fyi))
 
 ### Backend & Architecture
 

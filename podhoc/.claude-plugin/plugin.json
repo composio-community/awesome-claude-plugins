@@ -1,0 +1,12 @@
+{
+  "name": "podhoc",
+  "description": "Quote, generate and retrieve private podcasts from source material through the Podhoc MCP server.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Nexo Apex SL",
+    "url": "https://podhoc.com/"
+  },
+  "homepage": "https://podhoc.com/integrations/ai-agents/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://podhoc.com/privacy/"
+}

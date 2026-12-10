@@ -5,6 +5,18 @@
   "repository": "https://github.com/composio/awesome-claude-plugins",
   "plugins": [
     {
+      "name": "podhoc",
+      "category": "integrations",
+      "description": "Generate private, personalized podcasts from source material through Podhoc MCP.",
+      "author": "Nexo Apex",
+      "tags": [
+        "mcp",
+        "audio",
+        "podcasts",
+        "research"
+      ]
+    },
+    {
       "name": "connect-apps",
       "category": "integrations",
       "description": "Connect Claude to 500+ apps - Gmail, Slack, GitHub, Notion, and more",

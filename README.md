@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [ours-mcp](https://github.com/muranwirebaugh-cmyk/ours-mcp) - Claude Code plugin, skill, and Streamable HTTP MCP server for BNB Smart Chain Pyth perpetuals across 11 feeds (BTC, ETH, 24/7 Gold XAU, Silver XAG, BNB, SOL): 48 standard gasless/OpenAPI tools plus 50 Binance Agentic Wallet and SubaccountRouter zero-private-key session tools with 0.02% OI-balancing fees and 0% profit haircut. ([Website](https://ours.meme/agent))
 
 ### Frontend & Design
 

@@ -169,6 +169,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Image and Video Generation
 
+- [martllm](https://github.com/al-global-tech/martllm-claude-plugin) - Make pictures, videos, voice-overs and music from a Claude Code session with one MartLLM account (sign in in the browser, no API key to copy). Bundles a remote MCP server for 660 AI models, a keyless MCP server that lists models and quotes a request before anything is made, and a `martllm` skill that guides model choice, quoting, waiting for jobs and saving files. ([Website](https://martllm.com/?ref=agent:awesome-claude-plugins))
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 - [taisly-agent-kit](https://github.com/taisly/agent) - Claude Code plugin, skill, SDK, CLI, and MCP server for publishing short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly.
 

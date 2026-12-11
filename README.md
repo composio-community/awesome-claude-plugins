@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [yolo-merge](https://github.com/huytieu/decision-model-leaderboard/tree/main/plugins/yolo-merge) - Reads a pull request diff and answers YOLO or NO YOLO, with risk by area and likely bug types with file and line, in about half a second. Adds the /yolo command to Claude Code.
 
 ### Agent Memory
 

@@ -135,6 +135,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [backend-architect](./backend-architect) - Backend architecture patterns, API design, database schemas, and system design.
 - [mcp-builder](./mcp-builder) - Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs.
 - [agent-sdk-dev](./agent-sdk-dev) - Claude Agent SDK development helper for building custom AI agents.
+- [eu-b2b-compliance](https://github.com/usernamap/eu-b2b-compliance-mcp) - Pan-EU 2026 B2B compliance Claude Code plugin & Remote MCP server (27 read-only tools): Factur-X PDF/A-3, Peppol BIS 3.0 UBL, XRechnung 3.0, FatturaPA, KSeF, Facturae, Stripe -> Factur-X webhooks, live INSEE/VIES Art. 138/OpenPeppol & ISO 20022 SEPA.
 - [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
 
 ### DevOps & Performance

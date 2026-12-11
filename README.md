@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [baton](https://github.com/sulabo/baton) - A checked session handoff for Claude Code and Codex: a one-page HANDOFF.md you can read and edit, checked for secrets on save and loaded once in the next session with its age. ([Website](https://sulabo.github.io/baton/))
 
 ### Backend & Architecture
 

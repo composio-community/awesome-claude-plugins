@@ -12,6 +12,18 @@
       "tags": ["integrations", "oauth", "gmail", "slack", "github", "notion"]
     },
     {
+      "name": "lead-scorer-outreach",
+      "category": "integrations",
+      "description": "Qualify B2B companies against product-specific scoring criteria and prepare outreach drafts in a Lead Scorer workspace.",
+      "author": "Nymphar.AI",
+      "tags": [
+        "crm",
+        "lead-scoring",
+        "outreach",
+        "mcp"
+      ]
+    },
+    {
       "name": "frontend-design",
       "category": "frontend",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

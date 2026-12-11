@@ -21,6 +21,27 @@
       }
     },
     {
+      "name": "lead-scorer-outreach",
+      "category": "integrations",
+      "description": "Qualify B2B companies against product-specific scoring criteria and prepare outreach drafts in a Lead Scorer workspace.",
+      "author": {
+        "name": "Nymphar.AI"
+      },
+      "tags": [
+        "crm",
+        "lead-scoring",
+        "outreach",
+        "mcp"
+      ],
+      "source": {
+        "source": "git-subdir",
+        "url": "nymphar-ai/lead-scorer-plugin",
+        "path": "plugins/lead-scorer-outreach",
+        "sha": "5f6b7ed3660de0af5051642cc60c2eb3d4eef022"
+      },
+      "license": "UNLICENSED"
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

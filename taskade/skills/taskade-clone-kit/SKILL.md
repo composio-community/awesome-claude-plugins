@@ -1,6 +1,6 @@
 ---
 name: taskade-clone-kit
-description: Copy a Taskade app kit into the user's workspace and make it theirs in 3 steps (their name and look, their data, their automations on), with a check after each step. Use when the user says "use this template", "clone this kit", "copy this app", "make this app mine", "I found an app on taskade.com/apps", or names a kit page. To build a new app from an idea, use taskade-build-app instead. For a project template, use the front door taskade. Next jobs are taskade-spreadsheet-to-app to bring in the user's real rows, taskade-check-app to check the copy, taskade-publish-app to publish it.
+description: Copy a Taskade app kit into the user's workspace and make it theirs (name and look, data, automations on), and check each step. Use when the user says "clone this kit", "use this template", "make this app mine" or "I found an app on taskade.com/apps". Not for a project template (use taskade).
 ---
 
 # Clone an app kit and make it yours
@@ -56,8 +56,11 @@ Ask 3 short questions: the business name, the one color of the brand (or "keep i
 
 ## 4. Report
 
+- A copy starts as a draft, with no live address. When the server lists `list_my_apps`, call it with the `spaceId` of the copy as `app`. If `app.link` has an address, give it: it is the live address. In the same message, say that the access settings are not confirmed until the owner reads 2 settings in the Publish menu, "Who can open it" and "Who can use this app's data", and offer the taskade-secure-app check before the user shares the link. If it is empty, give the first item of `health`: its `finding`, then its `fix`. When the user says that the fix is done, call `list_my_apps` again, and give `app.link` with the same access words. Never write a live address yourself.
+
 ```
 Copy: Agency Client Portal  https://www.taskade.com/spaces/{spaceId}
+Live link: not live yet. Open the app in Taskade and click Publish (list_my_apps)
 Name and look: "Northwind Studio", primary color teal (the header, src/index.css)
 Agent: "Project helper" knows Projects and Updates
 Data: 6 sample rows kept, real rows: next step

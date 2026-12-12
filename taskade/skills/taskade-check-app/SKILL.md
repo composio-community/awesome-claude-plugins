@@ -1,6 +1,6 @@
 ---
 name: taskade-check-app
-description: Check the health of the user's Taskade Genesis apps and get one table of pages, lists and automations, each marked pass, fail or not checked, with the fix for each fail and the most urgent fix first. Reads only, changes nothing. Use when the user says "is my app OK", "check my apps", "health check", "what do I fix first", "audit my app", "is my app ready to share", or before a release. When the user names one problem to fix, use taskade-fix-app instead. Next jobs are taskade-fix-app for a fix in the app code, taskade-secure-app for who can sign in, taskade-fix-first-screen for the first screen, taskade-publish-app to release.
+description: Check the health of Taskade Genesis apps and get one table of pages, lists and automations, with the most urgent fix first. It only reads. Use when the user says "is my app OK", "check my apps", "audit my app" or "is my app ready to share". Not for who can sign in (use taskade-secure-app).
 ---
 
 # Check a Taskade app
@@ -79,5 +79,7 @@ Fix first:
 ```
 
 For each fix, name the skill that does it: taskade-fix-flows for an automation, taskade-fix-app for the app code, taskade-secure-app for who can sign in, taskade-fix-first-screen for the first screen. For a fix that no skill makes, give one request for Taskade EVE with the app link `https://www.taskade.com/spaces/{spaceId}`.
+
+When the fixes are done, offer the next job: a release with a backup and a way back (taskade-publish-app).
 
 Links on https://www.taskade.com: app `/spaces/{spaceId}`, project `/d/{projectId}`, automation `/flows/{flowId}`, agent `/agent/{agentId}`. Never invent another URL shape.

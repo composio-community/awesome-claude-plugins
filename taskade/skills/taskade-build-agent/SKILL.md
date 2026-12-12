@@ -1,6 +1,6 @@
 ---
 name: taskade-build-agent
-description: Create, tune, test and share a custom AI agent in the user's Taskade workspace, with instructions that the user approves, the projects and files that it must know, a few approved test questions with each answer shown, and a public link or a website embed. Load it before you make an agent public, because the user must check each knowledge item first, and each visitor chat spends AI credits of the workspace. Use when the user says "make me an agent", "build an AI agent in Taskade", "train an agent on my docs", "teach my agent about my business", "my agent gives wrong answers", "change my agent's instructions", "test my agent", "make my agent public", "embed my agent on my website" or "delete my agent". Not for asking an agent to do work (the front door taskade), an automation (Taskade EVE builds it, see the front door taskade), a broken app (taskade-fix-app) or a new app (taskade-build-app).
+description: Create, tune, test, share or delete a custom AI agent in Taskade. Load it before an agent goes public. Use when the user says "make me an agent", "train an agent on my docs", "my agent gives wrong answers" or "embed my agent on my website". Not for asking an agent to do work (use taskade).
 ---
 
 # Build, tune and test a Taskade agent

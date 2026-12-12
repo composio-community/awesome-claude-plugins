@@ -1,6 +1,6 @@
 ---
 name: taskade-fix-flows
-description: Fix, turn on or turn off the user's Taskade automations. Load it before any change or switch of an automation, because each one needs a preview, the owner's yes and a way back, and a turn off deletes the link of a shared form. It reads each automation and its last runs, finds the ones that are off, incomplete or failing, changes the value of a step setting, and can add a last step to an automation that is Off. A fix that the tools cannot make, for example a removed step, an approval step before a send or a different start, becomes a request for Taskade EVE. Use when the user says "my automation failed", "my automation does not run", "it uses too many credits", "the email never arrived", "turn my automation on", "turn off this automation" or "pause my automation". Not for a new automation or one run of an automation now (the front door taskade), a status report of the workspace (taskade-report), or the automations of a kit that the user just copied (taskade-clone-kit).
+description: Fix, change, turn on or turn off Taskade automations, each with a preview and the owner's yes. Load it before any change to an automation. Use when the user says "my automation failed", "the email never arrived" or "pause my automation". Not for a new automation or a run now (use taskade).
 ---
 
 # Make your Taskade automations work
@@ -94,7 +94,7 @@ Use this only when the server lists `add_automation_step`. It adds one step afte
 1. For an integration step, find the step and its fields with `list_automation_pieces`: first with no `piece` for the integrations, then with the `piece` for its steps and fields. A filter, a branch, a loop, a wait or an approval is a `type` with its own fields, and needs no `piece`.
 2. Show the owner the step and each field value in plain words, and get a yes.
 3. If the automation is On, the tool refuses it, and nothing changes. Note that it was On. Turn it off with step 4, with its own preview and yes. A turn off deletes the link of a shared form for good, and the step 4 preview says so. If the server does not list `switch_automation`, the owner turns it off in Taskade. Then add the step.
-4. Call `add_automation_step` with the `spaceId`, the `flowId` and the step. Leave out a secret field. The owner sets a connected account and a secret field in Taskade, never in the chat.
+4. Call `add_automation_step` with the `spaceId`, the `flowId` and the step. Leave out a secret field. The owner sets a connected account and a secret field in Taskade, never in the chat. To fill a new branch, call the tool again for each path in `added.paths` of the result.
 5. Show the owner `toTurnOn`, `needsAccount` and the automation link of the result. The owner finishes each named part in Taskade. When the last missing part is an account, connecting it can turn the automation on at once: say so before the owner connects it, and read the state again after. If the automation was On before item 3, offer to turn it on again with step 4, with its own preview and yes. If it was Off, leave it Off unless the owner asks.
 6. Read back with `edit_automation` and `mode: "read"` when the server lists it, and check that the new step is the last step of the automation, or of the branch path or the loop.
 

@@ -1,6 +1,6 @@
 ---
 name: taskade-repo-to-project
-description: Turn the plan of a code repository (a PRD or spec, a roadmap, a TODO file, TODO and FIXME comments, open GitHub issues) into a Taskade project that the team can see, with a source key and a link back on each task, and update the same project on a later run with no duplicate tasks. Use when a developer says "put this roadmap in Taskade", "turn the TODOs into tasks", "sync my GitHub issues to a Taskade project", "make a Taskade project from this PRD", "update the Taskade project from the repo", or "show the team what is left in this codebase". Not for a CSV or Excel file (taskade-spreadsheet-to-app), a Markdown file to import by hand (taskade-markdown), a status report (taskade-report), or an app with pages (taskade-build-app).
+description: Turn the plan of a repo (PRD, roadmap, TODO comments, GitHub issues) into a Taskade project, and update it with no duplicates. Use when a developer says "put this roadmap in Taskade", "turn the TODOs into tasks" or "sync my GitHub issues". Not for a CSV file (use taskade-spreadsheet-to-app).
 ---
 
 # Turn the plan of a repository into a Taskade project

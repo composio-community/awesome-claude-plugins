@@ -1,6 +1,6 @@
 ---
 name: taskade-build-app
-description: Plan a new Taskade Genesis app from a business goal, write a build request for Taskade EVE that makes the app safe and useful at its first publish, send the request to Taskade EVE from the chat or give a link that fills it in, then check the finished build against the plan. Use when the user says "build me an app", "I need a client portal", "a CRM", "a booking system", "a dashboard", "turn my process into an app", "plan a Taskade app", or describes a business process to run in Taskade. Also use when the user has a prototype, a mockup, a design file, a demo or a spreadsheet that runs a process, and wants a live app that people can use ("make this real", "turn my prototype into a real app"). To import the rows of a file, use taskade-spreadsheet-to-app. To publish an app that exists, use taskade-publish-app. Next jobs are taskade-spreadsheet-to-app to bring in the real rows, taskade-check-app and taskade-secure-app after the build, taskade-publish-app for the first publish.
+description: Plan a new Taskade Genesis app, write its build request for Taskade EVE and check the build. Use when the user says "build me an app", "a client portal", "a CRM", "a booking system", "a dashboard" or "make this prototype real". Not for a live link in one go (use taskade-launch-app).
 ---
 
 # Build a new Taskade app
@@ -77,7 +77,7 @@ Add these lines to every request. Each one prevents a problem that new apps meet
 
 - **One first action.** "The first screen has one clear button that saves a record by hand, with no AI, near the top of a phone screen." A copy on the Free plan has no AI credits, and a person who can act at once comes back.
 - **Sample rows.** "Each page shows 5 to 8 made-up sample rows that show each status. Mark each one with the word Sample in a Text field named Sample, and show a small 'Sample data' label. Sample dates move with today. Use example.com emails and 555 phone numbers, and no real people or brands." Never put the mark in the title: other lists match rows by title.
-- **Who signs in.** "Sign-up is by invitation (only people I add)." Ask for open sign-up only when strangers need their own accounts. For a client portal, add: "Each client sees only their own rows. Staff see all rows. Staff pages check the Admin role."
+- **Who signs in.** Leave out a sign-in unless the user asks for one, each client must see only their own rows, or the app holds private client data (contact details, money or private notes). Then add one sign-up line: "Sign-up is by invitation (only people I add)." When strangers need their own accounts, as in a signup community or a member club, add "Sign-up is open to anyone." in its place. For a client portal, add: "Each client sees only their own rows. Staff see all rows. Staff pages check the Admin role." A first build with a sign-in screen stays a draft until the owner picks who can open the app and publishes it in Taskade.
 - **Private lists.** "A list with other people's contact details, money or private notes is for signed-in users only. A public form only adds rows and never shows them."
 - **Automations that run with 0 credits.** "Each automation is complete, so that I can turn it on. It mails only me or a member, skips the sample rows, and writes a plain summary from the row fields with no AI step. A schedule runs once a week at most." Add an AI step only where AI is the job of the app, and then say on the screen that it uses AI credits.
 - **A narrow phone.** "On a phone, nothing scrolls sideways, and the key number shows at the top."
@@ -124,8 +124,8 @@ Out of scope: online payments. A visitor cannot mark anything as Paid.
 
 When Taskade EVE finishes, it lists what it built, the defaults it chose and what it needs from the user. Ask the user to tell you when the build is done. Then:
 
-- Ask the user for the name of the new app.
-- Call `list_spaces` and find the space with that name. A space under a workspace has a `parentId`. Send `pageInfo.endCursor` as `after` until `pageInfo.hasNextPage` is false. If no name matches, or more than one name matches, ask the user which space it is.
+- Find the new app. When the server lists `list_my_apps`, call it with no `app`. The list starts with the newest app: take the first app whose `workspace` is the workspace that got the request, and use its `spaceId`.
+- Without that tool, ask the user for the name of the new app. Call `list_spaces` and find the space with that name. A space under a workspace has a `parentId`. Send `pageInfo.endCursor` as `after` until `pageInfo.hasNextPage` is false. If no name matches, or more than one name matches, ask the user which space it is.
 - Read the app: `inspect_space` on `.`, `list_projects`, `list_fields` for each project, `list_agents`, `list_automations`, and the `.taskflow` file of each automation. Read `app/src/App.tsx` and the files in `app/src/pages/`.
 - If the new space has `projects/memory/TASKS.md`, it holds the build plan of Taskade EVE. Read it.
 
@@ -142,7 +142,7 @@ Give one table, one row for each line of the plan and of the contract:
 ```
 
 - Use pass, fail, owner confirmed or not checked. Write "not checked" for each line that the files do not show (the look on a phone), and give the user the step to check it in Taskade. For the On switch of an automation, `get_flow_runs` returns `automation.enabled`. If that call is refused, mark it "not checked".
-- The access lines are the owner's to confirm before the first publish. Ask the owner to open the **Publish** menu of the app and read you 2 settings: "Who can open it" (before the first publish, the menu reads "Who can open it after you publish") and "Who can use this app's data". For staff or clients, the first one is "Each person signs in", then "Only people I add" under "Who can join". For each list with private data, the second one is "Signed-in users only". Every signed-in person can read such a list, so the taskade-secure-app skill checks the staff lists and the private entries of each client. Until the owner reads both back, the check ends with "Not ready to publish: the access settings are not confirmed."
+- The access lines are the owner's to confirm before the first publish, and before anyone shares the link of a first build that is live already. Ask the owner to open the **Publish** menu of the app and read you 2 settings: "Who can open it" (before the first publish, the menu reads "Who can open it after you publish") and "Who can use this app's data". For staff or clients, the first one is "Each person signs in", then "Only people I add" under "Who can join". For each list with private data, the second one is "Signed-in users only". Every signed-in person can read such a list, so the taskade-secure-app skill checks the staff lists and the private entries of each client. Until the owner reads both back, the check ends with "Not ready to share: the access settings are not confirmed."
 - For each fail, give the fix: the marker field and the marks with the steps in [the sample rows reference](references/sample-rows.md), a field with `set_field` (get a "yes" first), a code change with the taskade-fix-app skill, or one request for Taskade EVE with the app link `https://www.taskade.com/spaces/{spaceId}`.
 
 ## 6. Put the real data into the app
@@ -153,5 +153,14 @@ Write no row before the user says "yes" to the plan for the data.
 - Rows in a project that exists: offer `copy_project`. It copies a project that you can read to a workspace. The destination is the `spaceId` of the new app space. The copy is a new project with a new id. Get the user's "yes" before the copy.
 
 For a change to the app after the build, give the request text and the app link `https://www.taskade.com/spaces/{spaceId}`. The user opens the app and gives the request to Taskade EVE there. Before the first publish, the owner confirms the access lines, the taskade-secure-app skill checks who can sign in, and the taskade-publish-app skill backs up the app and walks the owner through Publish.
+
+## 7. Give the live link
+
+- When a first build finishes and its build passes, Taskade puts the app live at an unlisted address: search engines do not list it. A first build with a sign-in screen stays a draft until the owner picks who can open the app.
+- When the server lists `list_my_apps`, call it with the `spaceId` of the app as `app`. Its `app.link` is the live address. Give it to the user. Never write a live address yourself. Until the owner reads back the 2 access settings of step 5, the message with the link says "Not ready to share: the access settings are not confirmed."
+- If `app.link` is empty right after the build, wait one minute and call `list_my_apps` once more. If it is still empty, give the first item of `health`: its `finding`, then its `fix`. When the user says that the fix is done, call `list_my_apps` again and give `app.link`.
+- Without that tool, ask the owner to read the live address in the Publish menu of the app.
+
+Offer the next job: a check of the new app (taskade-check-app).
 
 Links on https://www.taskade.com: app `/spaces/{spaceId}`, project `/d/{projectId}`, automation `/flows/{flowId}`, agent `/agent/{agentId}`, new build `/create?prompt=`. Never invent another URL shape, and never put `?prompt=` on any other Taskade URL.

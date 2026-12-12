@@ -1,6 +1,6 @@
 ---
 name: taskade-fix-first-screen
-description: Make the first screen of a Taskade Genesis app show its result at once on a phone, with one first action that saves by hand with 0 AI credits and sample rows that are marked as samples, then prove it with a screenshot before and after. Use when the user says "my app looks generic", "it looks AI-made", "make it look professional", "it looks bad on my phone", "nobody clicks" or "visitors leave". For a blank page, an error or data that does not show, use taskade-fix-app instead. Next jobs are taskade-fix-app for a bug that the check finds, taskade-publish-app to release the change.
+description: Make the first screen of a Taskade Genesis app show its result on a phone, and prove it with screenshots. Use when the user says "my app looks generic", "it looks AI-made", "it looks bad on my phone", "nobody clicks" or "visitors leave". Not for a blank page or an error (use taskade-fix-app).
 ---
 
 # Fix the first screen of a Taskade app
@@ -60,5 +60,7 @@ Get a "yes" for the plan, then a "yes" for each file change. Do one change at a 
 - The six checks, before and after.
 - Each file changed and each row added, with one line each.
 - The way back: Version History in Taskade restores the app, the before text of each change is in this chat, and each sample row can be deleted by its task id after a "yes".
+
+Offer the next job: a release of the change with a backup (taskade-publish-app).
 
 Links on https://www.taskade.com: app `/spaces/{spaceId}`, project `/d/{projectId}`, automation `/flows/{flowId}`, agent `/agent/{agentId}`. Never invent another URL shape.

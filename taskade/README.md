@@ -1,6 +1,6 @@
 # Taskade
 
-Source and updates: https://github.com/taskade/skills. This folder is a copy of version 0.8.3.
+Source and updates: https://github.com/taskade/skills. This folder is a copy of version 0.9.4.
 
 This plugin connects Claude to your [Taskade](https://www.taskade.com) workspace. Its skills tell Claude which Taskade tools to use and what to check before it reports back.
 
@@ -24,6 +24,7 @@ Then run `/mcp`, select **taskade** and sign in.
 ## Skills
 
 - **taskade**: the front door. It connects Taskade, shows what is in the workspace, reads and changes projects, tasks, fields, AI agents and Taskade Genesis app files, picks the project view that answers a question, and reads, runs and turns automations on or off.
+- **taskade-launch-app**: turns a goal in one sentence into a live app. It copies an app kit that fits, else sends the build to Taskade EVE, and gives you the live link.
 - **taskade-build-app**: plans a new Taskade Genesis app, writes the build request for Taskade EVE with a link that fills it in, and checks the build against the plan.
 - **taskade-spreadsheet-to-app**: turns a CSV or Excel file into a project or app, with sample rows first and the real rows after a yes, and skips duplicates.
 - **taskade-fix-app**: fixes a problem in a Taskade Genesis app, one checked change at a time, and proves it for a visitor, the owner and a signed-in member.

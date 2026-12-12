@@ -1,6 +1,6 @@
 ---
 name: taskade-report
-description: Write a one-screen status report from the user's Taskade projects (jobs, leads, invoices, tasks) and automations, with counts, what is overdue, which automations failed, and the decisions to make. Use when the user asks for "a weekly report", "status of my Taskade workspace", "how is my pipeline", "what is overdue", "are my automations working", or "summarize my projects". Next jobs are taskade-fix-flows for a failed automation and taskade-fix-app for an app problem that the report shows.
+description: Write a one-screen status report of Taskade projects (leads, invoices, tasks) and automations, with counts, what is overdue and what failed. Use when the user asks for "a weekly report", "status of my Taskade workspace", "how is my pipeline" or "are my automations working".
 ---
 
 # Status report from Taskade
@@ -60,5 +60,7 @@ Needs a decision:
 
 - Offer to save the report as a new project (`create_project` with the report as markdown).
 - If the user wants this every week, Taskade EVE can build it as an automation. Ask for the user's time zone if you do not know it. Give the user this request, with `<time zone>` replaced by that time zone: "Every Monday at 8am <time zone>, email me a summary of my Jobs and Invoices projects: the counts and the overdue titles, written from the row fields with no AI step." A summary with no AI step uses 0 AI credits, and each run counts as one automation run of the plan. Also give the link `https://www.taskade.com/spaces/{spaceId}` of the workspace or app in scope. The user opens it and gives the request to Taskade EVE there.
+
+Offer the next job: a fix of a failed automation (taskade-fix-flows), or a fix of an app problem that the report shows (taskade-fix-app).
 
 Links on https://www.taskade.com: app `/spaces/{spaceId}`, project `/d/{projectId}`, automation `/flows/{flowId}`, agent `/agent/{agentId}`. Never invent another URL shape.

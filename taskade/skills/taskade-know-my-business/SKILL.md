@@ -1,6 +1,6 @@
 ---
 name: taskade-know-my-business
-description: Write the business profile of the user once, as a project named Business Profile in their Taskade workspace (what the business sells, to whom, the offers and prices, the voice, the goals now, and the source of each fact), so that later jobs read it before they ask the user. Writes only facts that the user gave or approved, calls no AI model, and gives the profile to agents of the workspace as knowledge after a yes. Use when the user says "learn my business", "know my business", "set up my business profile", "remember what my company does", "here is our website, learn about us", "update my business profile" or "our prices changed, update the profile". Not for the instructions or knowledge of one agent (taskade-build-agent), a new app (taskade-build-app) or a status report (taskade-report).
+description: Write the user's business profile once as a Taskade project (offers, prices, customers, voice) from approved facts, so that later jobs and agents read it. Use when the user says "know my business", "learn my business" or "our prices changed". Not for one agent's knowledge (use taskade-build-agent).
 ---
 
 # Know my business

@@ -49,7 +49,7 @@ Name the agent's job, who uses it, and the records it must know: "A Dispatcher a
 - Taskade EVE can ask up to 3 short questions at the start, one time. Tell the user to answer them in the chat.
 - A build uses AI credits from the workspace plan.
 - When Taskade EVE finishes, it lists what it built, the defaults it chose and what it needs from the user.
-- A new app starts as a draft. The owner presses **Publish** in the Taskade app to put it on the web. For who can use the app, Taskade EVE proposes the setting and the owner applies it.
+- When a first build finishes and its build passes, Taskade puts the new app live at an unlisted address: search engines do not list it. A first build with a sign-in screen stays a draft until the owner picks who can open the app and presses **Publish** in the Taskade app. A later change waits for the owner's **Publish**. For who can use the app, Taskade EVE proposes the setting and the owner applies it. `list_my_apps` gives the live address, or the reason that the app has none and its fix.
 - Taskade EVE keeps its build plan in the workspace memory (`projects/memory/TASKS.md`). The taskade-fix-app skill reads it later.
 
 ## After the first build

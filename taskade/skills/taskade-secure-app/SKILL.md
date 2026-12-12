@@ -1,6 +1,6 @@
 ---
 name: taskade-secure-app
-description: Make a Taskade Genesis app safe to share with a guided check, so that private lists stay private, a visitor can add only what the owner allows, and the owner knows who can sign in. It reads the app code and the lists. When the server lists the access tools, it reads who can read and write each list, and sets the sign-up of the app with a preview and the owner's yes. Without them, it names the 2 settings for the owner to confirm in the Publish menu in Taskade ("Who can open it" and "Who can use this app's data"). It gives the fix for each risk. Use when the user says "who can see my app", "make my app private", "clients see each other", "is my app safe to share", "lock down my app", or before the first publish. For a full health check of pages and automations, use taskade-check-app instead. Next jobs are taskade-fix-app to fix a page, taskade-fix-flows for an automation, taskade-publish-app to publish after the check.
+description: Make a Taskade Genesis app safe to share, so that private lists stay private and only the right people can sign up. Use when the user says "who can see my app", "make my app private", "clients see each other" or "is my app safe to share". Not for a health check (use taskade-check-app).
 ---
 
 # Make a Taskade app safe to share
@@ -123,5 +123,7 @@ End with the app link `https://www.taskade.com/spaces/{spaceId}` and the way bac
 - The sign-up: the `undo` of the result puts the prior mode back. Ask the owner for a yes before you call it. The owner can also change it in the Publish menu, under "Who can join".
 - A list setting: the owner can change it again in the Publish menu.
 - The app code: Version History in Taskade restores it.
+
+Offer the next job: the publish after the check (taskade-publish-app).
 
 Links on https://www.taskade.com: app `/spaces/{spaceId}`, project `/d/{projectId}`, automation `/flows/{flowId}`, agent `/agent/{agentId}`. Never invent another URL shape.

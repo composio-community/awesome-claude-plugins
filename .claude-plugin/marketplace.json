@@ -21,6 +21,16 @@
       }
     },
     {
+      "name": "taskade",
+      "source": "./taskade",
+      "description": "Build, check and fix Taskade Genesis apps, AI agents and automations through the hosted Taskade MCP server",
+      "category": "integrations",
+      "tags": ["integrations", "mcp", "oauth", "projects", "ai-agents", "automation"],
+      "author": {
+        "name": "Taskade"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

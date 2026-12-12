@@ -1,0 +1,31 @@
+{
+  "name": "taskade",
+  "displayName": "Taskade",
+  "version": "0.8.3",
+  "description": "Use Taskade from Claude: plan a new Taskade Genesis app for Taskade EVE to build, check your apps, fix an app with proof, make the first screen work on a phone, make an app safe to share, make your automations work, clone an app kit, turn a spreadsheet into an app, publish with a way back, build and test an AI agent, turn the plan of a code repository into a project, and report on your projects and automations. Connects to the hosted Taskade MCP server with your Taskade login. The connection works on every Taskade plan, Free included. The Markdown skill works with no connection.",
+  "author": {
+    "name": "Taskade",
+    "email": "hello@taskade.com",
+    "url": "https://www.taskade.com"
+  },
+  "homepage": "https://www.taskade.com/mcp",
+  "repository": "https://github.com/taskade/skills",
+  "license": "MIT",
+  "keywords": [
+    "taskade",
+    "agent-skills",
+    "skills",
+    "mcp",
+    "ai-agents",
+    "automation",
+    "projects",
+    "tasks",
+    "genesis",
+    "no-code"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.taskade.com/docs/mcp",
+  "supportUrl": "https://help.taskade.com/en/",
+  "privacyPolicyUrl": "https://www.taskade.com/privacy",
+  "termsOfServiceUrl": "https://www.taskade.com/terms"
+}

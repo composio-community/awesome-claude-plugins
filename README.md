@@ -151,6 +151,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [security-guidance](./security-guidance) - Security best practices and vulnerability detection. OWASP guidelines and secure coding.
 - [security-sweep](https://github.com/Onome-AJ/security-sweep-plugin) - Comprehensive security scanner covering OWASP Top 10 (2025), Mobile Top 10 (2024), and LLM Top 10 (2025). Scans for hardcoded secrets, injection flaws, auth issues, misconfigurations, and AI-specific vulnerabilities.
 - [asqav-claude-code](https://github.com/jagmarques/asqav-claude-code) - Signs a tamper-evident Asqav receipt at the end of each Claude Code session: files edited (content hashes before/after), commands run (hashed), and git context. Verifiable by anyone at asqav.com/verify.
+- [secret-redactor](https://github.com/legoliath/claude-plugins/tree/main/plugins/secret-redactor) - Redacts API keys, tokens and passwords from Bash and Read tool output before the model sees them. Configurable placeholder, standard library Python, tested bench.
+- [secret-guard](https://github.com/legoliath/claude-plugins/tree/main/plugins/secret-guard) - Blocks commands that would print a secret (`.env`, private SSH keys, `printenv`, password-manager exports) and offers the safe form instead.
 
 ### Developer Productivity
 
@@ -162,6 +164,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 - [agntk](https://github.com/Phoenixrr2113/agntk) - Zero-config AI agent CLI with persistent named agents, 20+ built-in tools, and hardware-aware local model selection.
 - [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
+- [tmux-runner](https://github.com/legoliath/claude-plugins/tree/main/plugins/tmux-runner) - Runs long commands in persistent tmux sessions, locally or over SSH: real exit codes, incremental output, and a refusal to type into a busy session.
+- [proof-before-done](https://github.com/legoliath/claude-plugins/tree/main/plugins/proof-before-done) - Stop hook that blocks a reply claiming work is done without proof, once per turn. English and French patterns.
 
 ### Companion & Personality
 

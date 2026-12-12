@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [DeviceView](https://github.com/devicenexus/deviceview-ai-plugins) - Remote view, control and unattended access for Linux, Windows, macOS and Android: fleet search, device status, live view and scripts you confirm through the DeviceView remote MCP server (OAuth).
 
 ### Frontend & Design
 

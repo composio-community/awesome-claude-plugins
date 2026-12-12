@@ -100,6 +100,9 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [publishr-mcp](https://github.com/CancelYourSaas/publishr-mcp/tree/main/plugin) - Claude Code plugin and MCP server to write, score, and publish SEO articles as drafts to WordPress, Ghost, Notion, Shopify, HubSpot, or a webhook. ([Website](https://cancelyoursaas.com))
+- [seo-mcp](https://github.com/CancelYourSaas/seo-mcp/tree/main/plugin) - Claude Code plugin and MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, PageSpeed, and AI-search readiness checks. ([Website](https://cancelyoursaas.com))
+- [x-mcp](https://github.com/CancelYourSaas/x-mcp/tree/main/plugin) - Claude Code plugin and MCP server to find top posts and reply opportunities, draft, schedule, and post on X through a local Chrome extension with explicit confirmation. ([Website](https://cancelyoursaas.com))
 
 ### Frontend & Design
 
@@ -125,6 +128,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [ai-detector](https://github.com/CancelYourSaas/ai-detector/tree/main/plugin) - Claude Code plugin, `PreToolUse` git-push gate, and MCP server that flags AI-sounding copy in drafts, repos, and live sites with explainable rules and a local classifier. ([Website](https://cancelyoursaas.com))
 
 ### Agent Memory
 
@@ -171,6 +175,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 - [taisly-agent-kit](https://github.com/taisly/agent) - Claude Code plugin, skill, SDK, CLI, and MCP server for publishing short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly.
+- [hookcut-mcp](https://github.com/CancelYourSaas/hookcut-mcp/tree/main/plugin) - Claude Code plugin and MCP server that turns long videos into branded, captioned vertical shorts locally using word-timed transcripts, speaker tracking, and animated captions. ([Website](https://cancelyoursaas.com))
 
 ## Getting Started
 

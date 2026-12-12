@@ -171,6 +171,13 @@
       "description": "Analyze coding patterns and get personalized learning resources",
       "author": "Composio",
       "tags": ["productivity", "learning", "growth", "analytics"]
+    },
+    {
+      "name": "free-search",
+      "category": "integrations",
+      "description": "Zero-config keyless web search, page fetch, and live engine health probes via MCP — 25 engines, no API key, no account",
+      "author": "terry2010",
+      "tags": ["search", "web-search", "mcp", "keyless", "fetch", "research"]
     }
   ],
   "categories": [

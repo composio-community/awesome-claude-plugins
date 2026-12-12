@@ -1,6 +1,6 @@
 # Taskade
 
-Source and updates: https://github.com/taskade/skills. This folder is a copy of version 0.9.4.
+Source and updates: https://github.com/taskade/skills. This folder is a copy of version 0.9.5.
 
 This plugin connects Claude to your [Taskade](https://www.taskade.com) workspace. Its skills tell Claude which Taskade tools to use and what to check before it reports back.
 

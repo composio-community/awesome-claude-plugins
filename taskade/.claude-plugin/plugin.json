@@ -1,7 +1,7 @@
 {
   "name": "taskade",
   "displayName": "Taskade",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "description": "Use Taskade from Claude: launch an app from one sentence to a live link, plan a new Taskade Genesis app for Taskade EVE to build, check your apps, fix an app with proof, make the first screen work on a phone, make an app safe to share, make your automations work, clone an app kit, turn a spreadsheet into an app, publish with a way back, build and test an AI agent, turn the plan of a code repository into a project, and report on your projects and automations. Connects to the hosted Taskade MCP server with your Taskade login. The connection works on every Taskade plan, Free included. The Markdown skill works with no connection.",
   "author": {
     "name": "Taskade",

@@ -1,0 +1,17 @@
+{
+  "name": "lemryn",
+  "version": "0.6.17",
+  "description": "Solve and review Lean 4 proofs against a pinned theorem. Trace hidden sorry dependencies and inspect Lean axiom evidence.",
+  "author": {
+    "name": "Lemryn"
+  },
+  "homepage": "https://www.lemryn.com/?ref=claude-plugin",
+  "repository": "https://github.com/erangeles/lemryn-action",
+  "license": "MIT",
+  "keywords": [
+    "lean4",
+    "mathlib",
+    "theorem-proving",
+    "formal-verification"
+  ]
+}

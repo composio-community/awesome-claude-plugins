@@ -131,6 +131,20 @@
       }
     },
     {
+      "name": "lemryn",
+      "category": "quality",
+      "description": "Review Lean 4 proofs against a pinned theorem and trace unresolved dependencies",
+      "author": {
+        "name": "Lemryn"
+      },
+      "tags": [
+        "lean4",
+        "theorem-proving",
+        "code-review"
+      ],
+      "source": "./lemryn"
+    },
+    {
       "name": "code-review",
       "source": "./code-review",
       "description": "Comprehensive code review with best practices",

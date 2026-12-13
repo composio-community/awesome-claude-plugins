@@ -89,6 +89,17 @@
       "tags": ["git", "workflow", "deployment", "ci-cd"]
     },
     {
+      "name": "lemryn",
+      "category": "quality",
+      "description": "Review Lean 4 proofs against a pinned theorem and trace unresolved dependencies",
+      "author": "Lemryn",
+      "tags": [
+        "lean4",
+        "theorem-proving",
+        "code-review"
+      ]
+    },
+    {
       "name": "code-review",
       "category": "quality",
       "description": "Comprehensive code review with best practices",

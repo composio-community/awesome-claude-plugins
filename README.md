@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [box](https://github.com/Xeno-CI/box-cli) - Build, test and screenshot iOS and macOS apps on a real Mac from Windows or Linux; compile errors come back as file:line and one line per test. Claude Code plugin with skill and MCP tools (XenoBox account, prepaid).
 
 ### Agent Memory
 

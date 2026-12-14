@@ -1,0 +1,22 @@
+{
+  "name": "indiecrm",
+  "displayName": "IndieCRM",
+  "version": "0.1.13",
+  "description": "Manage CRM records and products, including product deletion, prepare and authorize eligible Gmail campaigns, request member connections, and run metered research and meeting analysis with workspace permissions.",
+  "author": {
+    "name": "IndieCRM",
+    "url": "https://indiecrm.app"
+  },
+  "homepage": "https://indiecrm.app/claude",
+  "privacyPolicyUrl": "https://indiecrm.app/privacy",
+  "repository": "https://github.com/danielsinewe/indiecrm-claude",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "crm",
+    "sales",
+    "pipeline",
+    "contacts",
+    "research"
+  ]
+}

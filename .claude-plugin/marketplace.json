@@ -21,6 +21,16 @@
       }
     },
     {
+      "name": "indiecrm",
+      "source": "./indiecrm",
+      "description": "Review deals and record follow-ups through the IndieCRM OAuth connector. Requires an IndieCRM account.",
+      "category": "integrations",
+      "tags": ["crm", "sales", "pipeline", "oauth"],
+      "author": {
+        "name": "IndieCRM"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

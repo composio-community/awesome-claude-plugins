@@ -1,6 +1,6 @@
 {
   "name": "free-search",
-  "version": "0.3.15",
+  "version": "0.3.18",
   "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out — no API key, no account, works with any model.",
   "license": "MIT",
   "author": {
@@ -30,10 +30,27 @@
   "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "free-search",
-    "shortDescription": "Keyless multi-engine web search",
+    "shortDescription": "Keyless web search, no API key",
     "longDescription": "Zero-config web search, page fetch, and live engine health probes across 25 keyless engines with failure-aware fallback.",
+    "developerName": "terry2010",
     "category": "Research",
+    "capabilities": [
+      "Web search across 25 keyless engines",
+      "Web page fetching",
+      "Search engine health probes"
+    ],
     "logo": "./assets/icon.png",
-    "websiteURL": "https://github.com/terry2010/claude-free-search"
+    "composerIcon": "./assets/icon.png",
+    "screenshots": [
+      "./assets/screenshot-1.png"
+    ],
+    "websiteURL": "https://github.com/terry2010/claude-free-search",
+    "supportURL": "https://github.com/terry2010/claude-free-search/issues",
+    "privacyPolicyURL": "https://github.com/terry2010/claude-free-search/blob/master/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/terry2010/claude-free-search/blob/master/TERMS.md",
+    "defaultPrompt": [
+      "Search the web for the latest news on a topic",
+      "Fetch and summarize a web page"
+    ]
   }
 }

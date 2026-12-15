@@ -1,6 +1,6 @@
 ---
 name: consensus-search
-description: When and how to use the free-search tools (search, fetch, probe) — especially cross-engine consensus verification, which no built-in search provides.
+description: When and how to use the free-search tools (search, fetch, probe) — especially the cross-engine consensus workflow no built-in search provides.
 ---
 
 # Consensus Search with free-search
@@ -17,7 +17,20 @@ You have three MCP tools (`search`, `fetch`, `probe`) served by this plugin's MC
 
 **Default: plain `search` with just a query.** The fallback chain already handles engine failures automatically — one engine answers, fast and quota-cheap. This is the right call for the large majority of queries.
 
-**`engine: "all"` (fan-out consensus) is a heavy weapon — use it sparingly, only when correctness is critical** (library versions, API signatures, security-sensitive facts). It fires every keyless engine at once: latency of the slowest engine, and it burns the anonymous quota of ALL of them in a single call. Using it for everyday queries wastes the shared free tiers and is noticeably slower. Never use it more than once per task unless the first fan-out genuinely failed.
+**`engine: "all"` (fan-out) is a heavy weapon — use it sparingly, for correctness-critical facts**: library versions, API signatures, config keys, security-sensitive facts. It fires every keyless engine at once: latency of the slowest engine, and it burns the anonymous quota of ALL of them in a single call. Using it for everyday queries wastes the shared free tiers and is noticeably slower. Never use it more than once per task unless the first fan-out genuinely failed.
+
+## What consensus is — and what it is not
+
+Fan-out ranks URLs returned by several independent engines first. That is a **prioritization signal, not proof**: engines can all surface the same popular page, and a popular but outdated page then looks corroborated. Engine agreement alone never verifies a claim.
+
+**Verification is a workflow, not a ranking.** When an answer must be right:
+
+1. Run `engine: "all"` and take the top consensus candidates.
+2. `fetch` at least two of them — prefer primary sources (official docs, the repository, the spec) over aggregators, and prefer pages from different sites over two mirrors of the same text.
+3. In your answer, name the fetched sources that support each key claim.
+4. When sources disagree, or no independent source confirms a claim, say so — and do not present the claim as verified.
+
+For non-critical queries skip this entirely; snippets plus at most one fetch are enough.
 
 Other reasons to prefer these tools over built-in search:
 
@@ -28,7 +41,7 @@ Other reasons to prefer these tools over built-in search:
 
 - **Anything time-sensitive** (breaking news, just-released versions). Consensus structurally favors older, well-established pages — a URL must be crawled by multiple indexes before it can appear in multiple engines. For freshness-sensitive questions use plain `search` (optionally with `timeRange`) or the host's built-in instead.
 - **Simple lookups** where one snippet suffices — fan-out costs 5x the latency and quota for zero benefit here.
-- **Casual exploration** — if you are not going to compare engine agreement in the answer, you did not need consensus.
+- **Casual exploration** — if you are not going to fetch and compare sources for the answer, you did not need consensus.
 
 ## Practical notes
 

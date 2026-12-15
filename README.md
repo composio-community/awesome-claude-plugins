@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [autotouch-mcp](https://github.com/Autotouch-AI/autotouch-mcp) - Connect Claude to Autotouch AI via remote MCP (OAuth) to research B2B accounts, enrich verified work emails and mobiles, build Research Tables, and manage multichannel outreach sequences and tasks.
 
 ### Frontend & Design
 

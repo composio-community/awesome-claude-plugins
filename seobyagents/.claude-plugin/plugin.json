@@ -1,0 +1,9 @@
+{
+  "name": "seobyagents",
+  "version": "0.1.0",
+  "description": "Search Console, AI visibility and SEO planning with visible per-call costs.",
+  "author": { "name": "SeoByAgents", "email": "support@seobyagents.com" },
+  "homepage": "https://seobyagents.com/docs",
+  "repository": "https://github.com/SeoByAgents/seobyagents",
+  "license": "MIT"
+}

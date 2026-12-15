@@ -101,6 +101,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
 
+- [seobyagents](./seobyagents) - SEO and AI visibility research through a hosted MCP connector, with six workflow skills and explicit cost approval.
+
 ### Frontend & Design
 
 - [frontend-design](./frontend-design) - Create distinctive, production-grade interfaces. Avoids generic "AI slop" with bold typography, unique color palettes, and creative layouts.

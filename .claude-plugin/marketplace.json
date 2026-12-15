@@ -249,6 +249,21 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "seobyagents",
+      "source": "./seobyagents",
+      "description": "SEO and AI visibility research with six workflow skills and explicit cost approval.",
+      "category": "integrations",
+      "tags": [
+        "seo",
+        "aeo",
+        "mcp"
+      ],
+      "author": {
+        "name": "SeoByAgents",
+        "email": "info@seobyagents.com"
+      }
     }
   ]
 }

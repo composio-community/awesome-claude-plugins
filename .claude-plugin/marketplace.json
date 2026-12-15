@@ -21,6 +21,16 @@
       }
     },
     {
+      "name": "teammates",
+      "source": "./teammates",
+      "description": "Connect Claude to Teammates.ai for customer support, B2B sales and recruiting.",
+      "category": "integrations",
+      "tags": ["integrations", "mcp", "support", "sales", "recruiting"],
+      "author": {
+        "name": "Teammates.ai"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "teammates": {
+      "type": "http",
+      "url": "https://api-hq.teammates.ai/mcp",
+      "oauth_resource": "https://api-hq.teammates.ai/mcp"
+    }
+  }
+}

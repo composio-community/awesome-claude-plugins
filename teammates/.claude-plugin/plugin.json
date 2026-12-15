@@ -1,0 +1,13 @@
+{
+  "name": "teammates",
+  "description": "Connect Claude to Teammates.ai for customer support, B2B sales and recruiting.",
+  "author": {
+    "name": "Teammates.ai",
+    "email": "support@teammates.ai",
+    "url": "https://teammates.ai"
+  },
+  "homepage": "https://teammates.ai/mcp",
+  "repository": "https://github.com/Teammates-AI/ai-teammates",
+  "license": "Apache-2.0",
+  "mcpServers": "./.mcp.json"
+}

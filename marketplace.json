@@ -12,6 +12,13 @@
       "tags": ["integrations", "oauth", "gmail", "slack", "github", "notion"]
     },
     {
+      "name": "teammates",
+      "category": "integrations",
+      "description": "Connect Claude to Teammates.ai for customer support, B2B sales and recruiting.",
+      "author": "Teammates.ai",
+      "tags": ["integrations", "mcp", "support", "sales", "recruiting"]
+    },
+    {
       "name": "frontend-design",
       "category": "frontend",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [Adlicio](https://github.com/daniel-ddtech/adlicio-plugin) - Customer research, competitor ad intelligence, and creative brief plugin for Claude Code, Cowork, and Claude apps. Bundles 9 research skills with a hosted OAuth MCP server covering 30+ review, Reddit, YouTube, TikTok, and ad library sources. ([Website](https://tryadlicio.com/claude-plugin))
 
 ### Frontend & Design
 

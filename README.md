@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local production-hygiene gate for AI coding agents and CI. Secret/forbidden-pattern checks, risky-command guard, lint/typecheck/test gates, quick a11y, and MCP server.
 
 ### Agent Memory
 

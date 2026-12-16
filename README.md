@@ -109,6 +109,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.
+- [slatebox](https://github.com/Slatebox/slatebox-plugin) - Skills and commands for mind maps, flowcharts, project plans and presentations that Claude draws on a shared, MIT-licensed Slatebox canvas your team edits live.
 
 ### Git & Version Control
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postcapy": {
+      "type": "http",
+      "url": "https://postcapy.com/mcp"
+    }
+  }
+}

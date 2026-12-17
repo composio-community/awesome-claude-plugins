@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [simreceipt](https://github.com/miguelangelxramirez/simreceipt) - Captures the iOS Simulator before and after a UI change and generates a before/after/changes image, a GIF and a markdown summary for the PR, and flags when nothing visible changed.
 
 ### Agent Memory
 
@@ -155,6 +156,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Developer Productivity
 
 - [CCHub](https://github.com/Moresl/cchub) - Desktop app for managing the Claude Code ecosystem — MCP marketplace, config profiles, skills & plugins browser, workflow templates, security audit. Built with Tauri v2 + React + Rust.
+- [quare-mcp](https://github.com/miguelangelxramirez/quare-mcp) - MCP config and /quare skill for QUARE, a paid Mac app (14-day trial) for annotating UI bugs on an iPhone or the iOS Simulator and sending them to Claude Code or Codex. Requires the QUARE Mac app.
 
 - [developer-growth-analysis](./developer-growth-analysis) - Analyzes your recent Claude Code chat history to identify coding patterns, development gaps, and curates personalized learning resources.
 - [skill-bus](./skill-bus) - The skill for connecting skills. Wire context, conditions, and other skills into any skill invocation — declaratively, without modification. Zero dependencies.

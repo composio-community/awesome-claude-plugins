@@ -111,7 +111,7 @@ Then offer two or three jobs of "Route each job" that fit the workspace, in plai
 ## Words
 
 - **Workspace** (a space, id `spaceId`): the container that `list_spaces` returns, not a project. Its Workspace DNA is its projects (memory, trees of tasks with custom fields, not folders), agents (intelligence) and automations (a trigger and steps, with 100+ integrations).
-- **Agent**: an AI agent in a workspace, with instructions and knowledge. Not you, and not **Taskade EVE**, the AI builder inside Taskade, which `prompt_agent` cannot call.
+- **Agent**: an AI agent in a workspace, with instructions and knowledge. Not you, and not **Taskade EVE**, which `prompt_agent` cannot call.
 - **App**: a Taskade Genesis app with its own space under a workspace, not a mobile app. **App kit**: a published app that people copy into a workspace, not an SDK.
 
 ## Small edits
@@ -127,8 +127,8 @@ Read a project (`read_project`, `list_tasks`) before you change it:
 - `assign_task` takes member handles (`list_project_members`). If one is not a member of the project or its workspace, nothing is assigned.
 - Other tools: `update_task`, `unassign_task`, `delete_task_note`, `delete_task_date`, `delete_task_field_value`, `list_folders`, `rename_project`, `list_templates`, `complete_project`, `restore_project`, `get_share_link`. `list_my_apps` (an app and its health), `app_access` and `list_my_kits`.
 - `run_flow` runs an automation that is On and starts "When asked". Then read `get_flow_runs`. After `unknown` or `running`, do not call `run_flow` again.
-- `create_automation` makes a new automation Off, so it runs nothing, with its steps in one line and no branch, loop, filter, wait or approval. `list_automation_pieces` gives the integrations, then the starts, steps and fields of one. Leave out the start for "When asked".
-- The user sets an account and a secret field in Taskade, never through MCP. A field that you leave out stays empty. Show `starts`, `costsAndSends`, `toTurnOn`, `needsAccount` and the automation link of the result. If an account is the last missing part, its connection can turn the automation on at once: say so, get a "yes" first, then read `get_flow_runs`. Else it stays Off. Turn it on with `switch_automation` only when the user asks.
+- `create_automation` makes a new automation Off, with its steps in one line and no branch, loop, filter, wait or approval. `list_automation_pieces` gives the integrations, then the starts, steps and fields of one. Leave out the start for "When asked".
+- The user connects each account and sets each secret field in Taskade, never in the chat. A field that you leave out stays empty. Show `starts`, `costsAndSends`, `toTurnOn` and the automation link. Give each `link` of `connectLinks` with the account of its `step`, else name the steps of `needsAccount`. Connecting the last missing account can turn the automation on at once: say so and get a "yes" first. When the user says it is done, read it with `switch_automation` (`turn: "on"`, no `confirm`), and `get_flow_runs` if it is On. Else it stays Off: turn it on only when the user asks.
 
 ## Hand off to Taskade EVE
 
@@ -160,8 +160,8 @@ At `done`, `get_build` gives what Taskade EVE built, its defaults, what it needs
 - Find: `search_kits` takes the job or part of a kit name, and returns at most 10 kits, each with its link and a PRO or paid mark. Without it, read `https://www.taskade.com/apps` and `https://www.taskade.com/apps/categories`, where each kit page shows what it holds and its price.
 - Clone: send `clone_kit` the link that the user gave and the root workspace of `list_spaces`. Every server takes `https://www.taskade.com/app/{slug}-{id}` and the listing id, and a newer server takes `https://www.taskade.com/apps/all/{slug}-{id}`. If the link is refused, send the id after its last `-`. A PRO kit needs a paid plan on the workspace. A paid kit must be bought on its kit page first.
 - With `switch_automation` on the server, the copy turns on each finished automation that starts on a schedule or on a Taskade event, and its AI steps can spend credits. Without it (ChatGPT and Codex), every automation stays Off for the user to turn on in Taskade. Say which before the "yes".
-- Make one confirmed copy for each copy that the user asks for. If the result says that the copy still runs, or a refusal says to check, find the new app in `list_spaces` and use it. Call `clone_kit` again only for a new copy that the user asks for.
-- Without `clone_kit`, the user clones in Taskade: give `https://www.taskade.com/app/{slug}-{id}?action=clone` (the "Clone app" button) to open while signed in. A paid kit asks for a one-time purchase first.
+- If the result says that the copy still runs, or a refusal says to check, find the new app in `list_spaces` and use it. Call `clone_kit` again only for a new copy that the user asks for.
+- Without `clone_kit`, the user clones in Taskade: give `https://www.taskade.com/app/{slug}-{id}?action=clone` (the "Clone app" button) to open while signed in.
 - After the copy: `list_spaces`, then `inspect_space`. Change its app with `write_file`.
 
 ## Project views

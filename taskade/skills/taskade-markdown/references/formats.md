@@ -1,6 +1,6 @@
 # Markdown that `create_project` accepts
 
-`create_project` reads its `content` as Markdown and makes the rows of the new project from it. Each rule below shows a WRONG input, what Taskade makes of it, and the CORRECT input. Paste into the List view follows other rules for some blocks, so these rules are for `create_project`.
+`create_project` reads its `content` as Markdown and makes the rows of the new project from it. Each rule below shows a WRONG input, what Taskade makes of it, and the CORRECT input. The **Markdown** import in the Taskade app follows the same rules. `create_task` and a paste into the List view follow other rules for some blocks.
 
 ## 1. Start with one `# Title` line
 
@@ -22,7 +22,7 @@ CORRECT:
 - Buy the domain
 ```
 
-When the first line is a `#` heading, it becomes the project name. A setext title (`Website launch` over a line of `=`) works too.
+When the first line is a `#` heading, it becomes the project name. A setext title (`Website launch` over a line of `=`) works too. With no such heading, the `title` of the front matter is the name.
 
 ## 2. Use `#` only for the title
 
@@ -58,18 +58,19 @@ CORRECT:
 - Send the email
 ```
 
-## 3. Use `##` for a section that holds rows
+## 3. Use a deeper heading for a section inside a section
 
 WRONG:
 
 ```markdown
 # Website launch
 
-### Copy
-- Write the home page
+## Copy
+## Home page
+- Write the hero text
 ```
 
-A `###` to `######` heading becomes a bold row. Nothing nests under it, so "Write the home page" is a row next to it.
+A heading holds the rows after it, up to the next heading of the same or a higher level. So "Home page" is a row next to "Copy", not under it.
 
 CORRECT:
 
@@ -77,8 +78,11 @@ CORRECT:
 # Website launch
 
 ## Copy
-- Write the home page
+### Home page
+- Write the hero text
 ```
+
+A `###` to `######` heading keeps its level, and the rows after it nest under it.
 
 ## 4. Make each row a list item
 
@@ -137,7 +141,7 @@ WRONG:
   Ask about parking
 ```
 
-A second line inside a list item, or a second paragraph, joins the text of the item: "Call the venue Ask about parking". A line break with two trailing spaces does the same inside an item.
+A second line inside a list item joins the text of the item: "Call the venue Ask about parking". A line break with two trailing spaces does the same inside an item.
 
 CORRECT:
 
@@ -147,6 +151,8 @@ CORRECT:
 - Call the venue
   - Ask about parking
 ```
+
+For a note on the row, use a quote (rule 11).
 
 ## 7. Indent a sub-item 3 spaces under `1.`
 
@@ -231,7 +237,7 @@ WRONG:
 ```
 ````
 
-The fence lines go, and each line inside becomes a plain row with its `#` or `-` as text. The project gets an empty name.
+`create_project` takes off this one fence. A paste and `create_task` do not: each line inside becomes a plain row with its `#` or `-` as text.
 
 CORRECT:
 
@@ -242,29 +248,30 @@ CORRECT:
 
 A code block inside the file also becomes one plain row for each line of code.
 
-## 11. Write each link inline
+## 11. Put a note in a quote right under its row
 
 WRONG:
 
 ```markdown
-# Docs
+# Venue
 
-- Read [the guide][guide]
+- Call the venue
 
-[guide]: https://example.com/guide
+> Ask about parking
 ```
 
-The row loses the link and its text: "Read".
+After a blank line, a quote is a row of its own: a quote row next to "Call the venue".
 
 CORRECT:
 
 ```markdown
-# Docs
+# Venue
 
-- Read [the guide](https://example.com/guide)
+- Call the venue
+  > Ask about parking
 ```
 
-A bare URL becomes a link too. `**bold**` and `*italic*` keep their style.
+On the next line, indented like the text of its row, the quote is the note of that row. The same holds for a line of text and a heading, with no indent. `create_task` and a paste make no note: there, the quote joins the text of the list item. Use `set_task_note` after `create_task`.
 
 ## 12. Write a list, not a table
 
@@ -289,9 +296,26 @@ CORRECT:
 - Milk, 1 left
 ```
 
-For real columns, write a CSV for the **Import CSV** tab (see the skill), or add a field after the import with `set_field`.
+For real columns, declare each field in a `fields:` block at the top of the file, and put the values at the end of each row:
 
-## 13. Set dates and people after the import
+```markdown
+---
+fields:
+  - name: Count
+    type: number
+  - name: Status
+    type: select
+    options: [In stock, Low]
+---
+# Stock
+
+- Eggs [Count:: 12] [Status:: In stock]
+- Milk [Count:: 1] [Status:: Low]
+```
+
+The field types are `string`, `number`, `boolean`, `select`, `rating`, `datetime`, `daterange`, `event` and `assign`. A name that is not in the block stays text in the row. A select value that is not in `options` is lost, and `warnings` lists it.
+
+## 13. Write dates and people in brackets at the end of the row
 
 WRONG:
 
@@ -308,28 +332,35 @@ CORRECT:
 ```markdown
 # Rent
 
-- [ ] Pay the rent
+- [ ] Pay the rent [due:: 2026-12-31] [assignee:: sam]
 ```
 
-After `create_project`, set the date with `set_task_date` and the person with `assign_task`.
+- A range: `[start:: 2026-12-18] [due:: 2026-12-20]`
+- A time: `[due:: 2026-12-20T15:00:00+07:00] [timezone:: Asia/Jakarta]`
+- A repeat: `[due:: 2026-12-20] [repeat:: RRULE:FREQ=WEEKLY]`
+- Two people: one bracket for each, with the handle or the email of a workspace member
+
+A bracket in the middle of the line stays text. One call takes at most 500 dates and assignees, and it refuses a larger file whole. `create_task` and a paste keep the brackets as text: use `set_task_date` and `assign_task` there.
 
 ## What the import drops
 
-- Front matter at the top of the file
+- Each front matter key other than `title` and `fields`
 - A `---` rule
 - A block of HTML on its own lines
 - A footnote and its note
+- The style of inline code and of a code block
 
 ## Checklist
 
 Before you call `create_project`:
 
 1. The first line is the title, as `# Title` or as a setext title, and no other line starts with `# `.
-2. Each section that holds rows is a `##` heading.
+2. Each section that holds rows is a `##` to `######` heading. A section inside a section has a deeper heading.
 3. Each row is a list item.
 4. A sub-item has 2 spaces under `-` and 3 spaces under `1.`.
 5. Each checkbox is `- [ ]` or `- [x]`.
-6. The file has no code fence around it, no table and no reference-style link.
-7. No row holds a date or a person that the user expects as a field.
+6. The file has no code fence around it and no table.
+7. Each date, person and field value is in brackets at the end of its row, and the `fields:` block names each field.
+8. Each note is a quote on the line right under its row.
 
-After the call, read the project with `read_project`. Make sure that the name, the row count, the nesting and the done boxes match the file.
+After the call, read `warnings`, then read the project with `read_project`. Make sure that the name, the row count, the nesting and the done boxes match the file.

@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [giftanalyzer](https://github.com/theguysaccount/giftanalyzer-mcp) - AI gift finder plugin, skill, and remote Streamable HTTP MCP / HTTP x402 server (`https://giftanalyzer.com/mcp`) that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library (5 free discovery/deadline tools + 3 paid AI tools via Stripe passes $9+ or Base USDC x402). ([Website](https://giftanalyzer.com))
 
 ### Frontend & Design
 

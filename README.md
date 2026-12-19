@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [redhand](https://github.com/crocs/redhand) - Zero-dependency anti-cheat Claude Code plugin (`SessionStart`/`PreToolUse`/`Stop` hooks, `SKILL.md`, and STDIO MCP server) that catches test tampering, `@ts-ignore`/`as any`, empty `catch {}` blocks, hollow stubs, and broken caller imports before a turn ends.
 
 ### Agent Memory
 

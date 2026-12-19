@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) with 7 Claude Code skills for B2B lead discovery, buying-signal tracking, and LinkedIn/email outbound drafting.
 
 ### Frontend & Design
 

@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - European EN 16931 e-invoicing (XRechnung 3.0, Factur-X PDF/A-3b, Peppol BIS 3.0), TypeCode 381 credit notes, EU VAT / GoBD audit archives, DATEV EXTF / French FEC, and ISO 20022 SEPA pain.001 / camt.053 skill + keyless 11-tool Remote MCP. ([Website](https://levelpdf.com))
 
 ### Frontend & Design
 

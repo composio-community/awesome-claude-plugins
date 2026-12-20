@@ -12,6 +12,13 @@
       "tags": ["integrations", "oauth", "gmail", "slack", "github", "notion"]
     },
     {
+      "name": "teammates",
+      "category": "integrations",
+      "description": "Check workspace status, connected apps and support tickets with read-only access.",
+      "author": "Teammates.ai",
+      "tags": ["integrations", "mcp", "support"]
+    },
+    {
       "name": "frontend-design",
       "category": "frontend",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

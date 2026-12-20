@@ -21,6 +21,16 @@
       }
     },
     {
+      "name": "teammates",
+      "source": "./teammates",
+      "description": "Check workspace status, connected apps and support tickets with read-only access.",
+      "category": "integrations",
+      "tags": ["integrations", "mcp", "support"],
+      "author": {
+        "name": "Teammates.ai"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

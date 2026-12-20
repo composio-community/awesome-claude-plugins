@@ -1,6 +1,6 @@
 {
   "name": "teammates",
-  "description": "Connect Claude to Teammates.ai for customer support, B2B sales and recruiting.",
+  "description": "Check workspace status, connected apps and support tickets with read-only access.",
   "author": {
     "name": "Teammates.ai",
     "email": "support@teammates.ai",
@@ -9,5 +9,9 @@
   "homepage": "https://teammates.ai/mcp",
   "repository": "https://github.com/Teammates-AI/ai-teammates",
   "license": "Apache-2.0",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "version": "1.2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://teammates.ai/legal/privacy-policy",
+  "documentationUrl": "https://teammates.ai/mcp"
 }

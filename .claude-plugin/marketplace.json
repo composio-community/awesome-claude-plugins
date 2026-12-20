@@ -23,9 +23,9 @@
     {
       "name": "teammates",
       "source": "./teammates",
-      "description": "Connect Claude to Teammates.ai for customer support, B2B sales and recruiting.",
+      "description": "Check workspace status, connected apps and support tickets with read-only access.",
       "category": "integrations",
-      "tags": ["integrations", "mcp", "support", "sales", "recruiting"],
+      "tags": ["integrations", "mcp", "support"],
       "author": {
         "name": "Teammates.ai"
       }

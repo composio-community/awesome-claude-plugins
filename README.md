@@ -151,6 +151,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [security-guidance](./security-guidance) - Security best practices and vulnerability detection. OWASP guidelines and secure coding.
 - [security-sweep](https://github.com/Onome-AJ/security-sweep-plugin) - Comprehensive security scanner covering OWASP Top 10 (2025), Mobile Top 10 (2024), and LLM Top 10 (2025). Scans for hardcoded secrets, injection flaws, auth issues, misconfigurations, and AI-specific vulnerabilities.
 - [asqav-claude-code](https://github.com/jagmarques/asqav-claude-code) - Signs a tamper-evident Asqav receipt at the end of each Claude Code session: files edited (content hashes before/after), commands run (hashed), and git context. Verifiable by anyone at asqav.com/verify.
+- [cleandesk](https://github.com/muyaowang24/cleandesk) - Audits what Claude Code loads into context at session start (CLAUDE.md and its imports, memory, skill descriptions, MCP servers) with token estimates, flags hidden Unicode, likely secrets and personal paths, and guards paths listed in `.agentignore` with a PreToolUse hook, so material a task does not need stays out of context and false-positive safety refusals drop.
 
 ### Developer Productivity
 

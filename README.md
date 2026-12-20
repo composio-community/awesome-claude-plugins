@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [vreauestimare-pentru-firme](https://github.com/vreauestimare/vreauestimare-mcp) - Remote MCP server and two skills for Romanian businesses. Finds a business's page on VreauEstimare.ro and takes its claim up to the confirmation email, or signs up a business that has no page yet. The person at the business does the last step in a browser. No account or key needed. ([Website](https://vreauestimare.ro/mcp/))
 
 ### Frontend & Design
 

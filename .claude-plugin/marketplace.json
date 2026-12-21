@@ -249,6 +249,16 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "free-search",
+      "source": "./free-search",
+      "description": "Zero-config keyless web search, page fetch, and live engine health probes via MCP — 25 engines, no API key, no account",
+      "category": "integrations",
+      "tags": ["search", "web-search", "mcp", "keyless", "fetch", "research"],
+      "author": {
+        "name": "terry2010"
+      }
     }
   ]
 }

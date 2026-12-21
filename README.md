@@ -109,6 +109,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [canvas-design](./canvas-design) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters and static pieces.
 - [senior-frontend](./senior-frontend) - React/Next.js/TypeScript development patterns with bundle analysis, component generation, and accessibility best practices.
 - [frontend-developer](./frontend-developer) - Frontend development specialist agent for building modern web interfaces.
+- [design](https://github.com/jindraregal/design-skill) - Design, restyle or review UI: picks one of 22 tastes before building, keeps visual decisions in CSS variables and checks Playwright screenshots on phone and desktop. Instructions only, no scripts.
 
 ### Git & Version Control
 

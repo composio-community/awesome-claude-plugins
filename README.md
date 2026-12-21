@@ -129,6 +129,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [monot](https://github.com/rajnandan1/monot) - Persistent memory across Claude Code sessions, keyed to the git branch: where the work stopped, decisions made, and approaches already rejected. Also works in Codex with the same memory.
 
 ### Backend & Architecture
 

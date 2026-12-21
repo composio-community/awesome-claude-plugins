@@ -85,6 +85,7 @@ Ask Claude to send you a test email. If you receive it, Claude is now connected 
   - [Documentation & Security](#documentation--security)
   - [Developer Productivity](#developer-productivity)
   - [Companion & Personality](#companion--personality)
+  - [Home & Family](#home--family)
 - [Getting Started](#getting-started)
 - [Contributing](#contributing)
 - [Resources](#resources)
@@ -166,6 +167,10 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Companion & Personality
 
 - [claude-familiar](https://github.com/yaniv-golan/claude-familiar) - Enhance Claude Code's `/buddy` companion with personality, mood, lore, and interactive commands (fortune, roast, haiku, focus timer). Mood shifts automatically on tool success/failure. Extensible — other plugins can layer traits and lore via `"x-familiarExtensions"` in their `plugin.json`.
+
+### Home & Family
+
+- [parent-recap](https://github.com/kinlace/parent-recap) - Evening email for parents in Finland and the Netherlands that sums up Wilma, eVaka, Eepos, MyClub, school email and class WhatsApp groups into what to know and do for each child, in each parent's language. Runs locally on Mac or Windows.
 
 ### Image and Video Generation
 

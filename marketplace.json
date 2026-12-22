@@ -12,6 +12,13 @@
       "tags": ["integrations", "oauth", "gmail", "slack", "github", "notion"]
     },
     {
+      "name": "taskade",
+      "category": "integrations",
+      "description": "Build, check and fix Taskade Genesis apps, AI agents and automations through the hosted Taskade MCP server",
+      "author": "Taskade",
+      "tags": ["integrations", "mcp", "oauth", "projects", "ai-agents", "automation"]
+    },
+    {
       "name": "frontend-design",
       "category": "frontend",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

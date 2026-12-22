@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [local-business-data](https://github.com/voygr-tech/local-business-data) - VOYGR: Local Business Data. Bring your list or CSV of US businesses and fill in missing phone numbers, websites, opening hours, owners and business emails, where found; checks each business is still open at its address and flags the ones that closed or moved. Signs in with OAuth through the bundled remote MCP server; install with `/plugin marketplace add voygr-tech/local-business-data`.
 
 ### Frontend & Design
 

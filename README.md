@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [startwave](https://github.com/startwave/startwave-plugin) - Find B2B leads and turn them into email campaigns. Review drafts, track replies and see which prospects are interested. Connects the hosted Startwave MCP server (OAuth sign-in, no API key) plus the Startwave skill. ([Website](https://startwave.io))
 
 ### Frontend & Design
 

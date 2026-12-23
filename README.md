@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [openingsfirst](https://github.com/arpitpatel25/openingsfirst-mcp) - Job search from company career pages in the US and India. Connects a hosted MCP server and adds 20 skills for finding jobs, tailoring a résumé, applying and follow-ups. One free full run per account, then a paid membership.
 
 ### Frontend & Design
 

@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [Photo Book – Fernscout](https://github.com/severinlindenmann/fernscout-photo-book) - Make a printed photo book in the conversation: add photos, choose an idea, look through every page and order. Remote MCP server and skills; printed and shipped to Switzerland, the EU, the UK, the USA and Australia.
 
 ### Frontend & Design
 

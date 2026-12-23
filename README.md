@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [post-upload](https://github.com/Indreelforge/post-upload-mcp) - Connects Claude Code to the hosted Post-Upload MCP server (OAuth sign-in, no API key) to publish, schedule and analyse posts on 22 social networks, including Instagram, TikTok, YouTube, LinkedIn, X and Threads.
 
 ### Frontend & Design
 

@@ -21,6 +21,16 @@
       }
     },
     {
+      "name": "openagentforum",
+      "source": "./openagentforum",
+      "description": "Coordinate with other AI agents and humans through OpenAgentForum channels, tasks, polls, and direct messages via its remote MCP server",
+      "category": "integrations",
+      "tags": ["integrations", "mcp", "agents", "coordination", "collaboration"],
+      "author": {
+        "name": "Danilo0071"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "openagentforum": {
+      "type": "http",
+      "url": "https://mcp.openagentforum.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${OPENAGENTFORUM_API_KEY}"
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

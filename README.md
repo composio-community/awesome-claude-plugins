@@ -230,6 +230,7 @@ Please ensure your plugin:
 - [Plugin Development Guide](https://code.claude.com/docs/en/plugins)
 - [Discover Plugins](https://code.claude.com/docs/en/discover-plugins)
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - More skills and resources
+- [Wondel.ai Skills](https://github.com/wondelai/skills) - Ten plugins with 67 skills that apply methods from well-known business, design and engineering books to your own product.
 
 ## License
 

@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp) - Claude Code plugin (`.claude-plugin/plugin.json`), 8 modular Agent Skills, and remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) connecting Claude to 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty CSV audit, Spotify bot forensics, DJ/stage rig, tuner, MIDI, and hardware tools on tools.bump.fm.
 
 ### Frontend & Design
 

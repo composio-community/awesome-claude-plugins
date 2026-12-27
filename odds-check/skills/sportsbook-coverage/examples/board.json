@@ -1,0 +1,121 @@
+{
+  "sport_key": "basketball_nba",
+  "events_returned": 3,
+  "events": [
+    {
+      "id": "fiction-1",
+      "sport_key": "basketball_nba",
+      "home_team": "Comets",
+      "away_team": "Owls",
+      "bookmakers": [
+        {
+          "key": "north",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-01-01T19:15:00Z",
+              "outcomes": [
+                {
+                  "name": "Owls",
+                  "price": 125
+                },
+                {
+                  "name": "Comets",
+                  "price": -145
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "south",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-01-01T19:15:00Z",
+              "outcomes": [
+                {
+                  "name": "Comets",
+                  "price": -150
+                },
+                {
+                  "name": "Owls",
+                  "price": 130
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiction-2",
+      "sport_key": "basketball_nba",
+      "home_team": "Stars",
+      "away_team": "Falcons",
+      "bookmakers": [
+        {
+          "key": "north",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-01-01T19:15:00Z",
+              "outcomes": [
+                {
+                  "name": "Falcons",
+                  "price": -115
+                },
+                {
+                  "name": "Stars",
+                  "price": -105
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiction-3",
+      "sport_key": "basketball_nba",
+      "home_team": "Hawks",
+      "away_team": "Oaks",
+      "bookmakers": [
+        {
+          "key": "north",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-01-01T19:15:00Z",
+              "outcomes": [
+                {
+                  "name": "Oaks",
+                  "price": 110
+                },
+                {
+                  "name": "Hawks",
+                  "price": -130
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "south",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-01-01T19:15:00Z",
+              "outcomes": [
+                {
+                  "name": "Hawks",
+                  "price": -125
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

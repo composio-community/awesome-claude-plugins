@@ -249,6 +249,16 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "odds-check",
+      "source": "./odds-check",
+      "description": "Check which games have two-sided moneylines at two sportsbooks in a ParlayAPI sample",
+      "category": "integrations",
+      "tags": ["sports-odds", "moneyline", "sports-data"],
+      "author": {
+        "name": "ParlayAPI"
+      }
     }
   ]
 }

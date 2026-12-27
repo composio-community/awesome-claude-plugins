@@ -1,0 +1,16 @@
+{
+  "name": "odds-check",
+  "version": "1.0.0",
+  "description": "Check which games have two-sided moneylines at two sportsbooks in a ParlayAPI sample. Use a saved file or make one public request without a key.",
+  "author": {
+    "name": "ParlayAPI"
+  },
+  "homepage": "https://github.com/JacobiusMakes/parlayapi-agent-tools/tree/main/plugins/odds-check",
+  "license": "MIT",
+  "keywords": [
+    "sports-odds",
+    "moneyline",
+    "sports-data",
+    "parlayapi"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "boxfor",
+  "version": "1.2.3",
+  "description": "Deploy Python, Node.js 22, SQLite, Docker, or GitHub apps to live HTTPS/WSS Ubuntu 24.04 VMs via boxfor.ai with zero signup, zero CAPTCHA, and zero PoW.",
+  "author": {
+    "name": "boxfor.ai",
+    "email": "ops@boxfor.ai",
+    "url": "https://boxfor.ai"
+  },
+  "homepage": "https://boxfor.ai",
+  "repository": "https://github.com/boxforai/boxfor",
+  "license": "MIT",
+  "keywords": [
+    "boxfor",
+    "boxfor.ai",
+    "boxfor-mcp",
+    "boxfor-deploy"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

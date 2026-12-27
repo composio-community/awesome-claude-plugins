@@ -230,6 +230,9 @@ Please ensure your plugin:
 - [Plugin Development Guide](https://code.claude.com/docs/en/plugins)
 - [Discover Plugins](https://code.claude.com/docs/en/discover-plugins)
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - More skills and resources
+- [Fixlane Security](https://github.com/lightsmite/fixlane-plugin) - Claude Code plugin & remote read-only MCP server checking installed developer software against known exploited CVEs with reviewed fix procedures.
+- [Jobrona](https://github.com/lightsmite/jobrona-mcp) - Remote MCP server & agent skill for searching 8M+ live ATS jobs, matching resumes with zero sign-in, salary benchmarks, and automated applications.
+- [YGift (GiftChecker)](https://github.com/lightsmite/giftchecker-mcp) - Public read-only remote MCP server & skill for Telegram collectible gift prices (Stars, TON, USD), rarity, and cheapest listings.
 
 ## License
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "boxfor": {
+      "type": "http",
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}

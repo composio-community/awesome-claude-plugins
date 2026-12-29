@@ -171,6 +171,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [nano-banana](https://github.com/Ibrahim-3d/nano-banana-claude-plugin) - Google Gemini image generation plugin. Text-to-image, text-guided image editing, style transfer, 4K output, search grounding, and multi-reference composition — all from a single `/genimage` command. Powered by `gemini-2.5-flash-image` and `gemini-3-pro-image-preview`.
 - [taisly-agent-kit](https://github.com/taisly/agent) - Claude Code plugin, skill, SDK, CLI, and MCP server for publishing short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook through Taisly.
+- [idea-grasp-marketplace](https://github.com/ideagrasp/idea-grasp-marketplace) - MIT Claude Code plugin marketplace with 30 creative skills and an 83-tool MCP server (`https://app.ideagrasp.io/mcp` or `npx -y ideagrasp-mcp` / `uvx ideagrasp-mcp`) for AI video (Kling 4.5, Seedance 2.6, Veo 3.1, HappyWan), 8K/transparent PNG images (Nano Banana 3, GPT Image 2), ElevenLabs v4 voiceovers, FFmpeg captions/editing, and Tripo3D/Meshy `.GLB` 3D generation. ([Website](https://ideagrasp.io))
 
 ## Getting Started
 

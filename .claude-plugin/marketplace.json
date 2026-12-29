@@ -171,6 +171,16 @@
       }
     },
     {
+      "name": "astradesk",
+      "source": "./astradesk",
+      "description": "Inspect native Windows controls through a read-only AstraDesk MCP connection",
+      "category": "quality",
+      "tags": ["windows", "ui-testing", "accessibility", "mcp"],
+      "author": {
+        "name": "Moresyl"
+      }
+    },
+    {
       "name": "backend-architect",
       "source": "./backend-architect",
       "description": "Backend architecture patterns and system design",

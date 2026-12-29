@@ -125,6 +125,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [RankCLI](https://github.com/integrallis/rankcli) - Technical SEO and AI-search audits of a site or build folder (280+ checks), AI crawler access checks and a CI regression gate. Claude Code plugin with skills and an MCP server.
 
 ### Agent Memory
 

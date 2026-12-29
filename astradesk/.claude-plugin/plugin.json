@@ -1,0 +1,17 @@
+{
+  "name": "astradesk",
+  "version": "1.0.0",
+  "description": "Check the foreground window or a native Windows control through an existing read-only AstraDesk MCP connection.",
+  "author": {
+    "name": "Moresyl"
+  },
+  "homepage": "https://github.com/Moresyl/AstraDesk/blob/main/README.en.md",
+  "repository": "https://github.com/Moresyl/AstraDesk",
+  "license": "MIT",
+  "keywords": [
+    "windows",
+    "mcp",
+    "accessibility",
+    "ui-testing"
+  ]
+}

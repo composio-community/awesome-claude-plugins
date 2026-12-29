@@ -121,6 +121,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 ### Code Quality & Testing
 
 - [AgentLint](https://github.com/0xmariowu/AgentLint) - Lint your repo for AI agent compatibility. 33 evidence-backed checks across 5 dimensions. Claude Code plugin.
+- [VibeTest](https://vibetest.cloud) - Claude Code plugin that tests the app you just changed: it explores the feature, writes test scenarios, runs them in a real browser (Android and iOS too) and records each run, then a separate reviewer that never saw the code decides pass or fail from the recording. Paid, with 3 quick tests and 1 full test free. ([Docs](https://vibetest.cloud/docs/))
 - [code-review](./code-review) - Comprehensive code review with best practices, patterns, and improvement suggestions.
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.

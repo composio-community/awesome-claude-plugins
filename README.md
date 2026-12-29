@@ -162,6 +162,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 - [agntk](https://github.com/Phoenixrr2113/agntk) - Zero-config AI agent CLI with persistent named agents, 20+ built-in tools, and hardware-aware local model selection.
 - [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
+- [swarm-it](https://github.com/B1lli/swarm-it) - Stop parallel Claude Code, Codex CLI, and Gemini CLI runs from colliding on the same files. Pure Python 3.9+ stdlib, zero external dependencies, MIT license, with file-conflict lane planning, host headroom guards, gentle 0.8x 429 backoff, and a browser repo scanner. ([Scanner](https://swarm-it-showcase.pages.dev))
 
 ### Companion & Personality
 

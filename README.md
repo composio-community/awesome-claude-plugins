@@ -125,10 +125,12 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [test-writer-fixer](./test-writer-fixer) - Automatically write and fix unit tests. Supports Jest, Vitest, Pytest, and more.
 - [debugger](./debugger) - Advanced debugging assistant for tracking down and fixing complex bugs.
 - [bug-fix](./bug-fix) - Analyzes stack traces and code to identify and fix bugs in your codebase.
+- [never-twice](https://github.com/mgabr55/never-twice) - Remembers shell commands that failed because the command itself was wrong, stops Claude once before it repeats one, and shows what worked. Bash and PowerShell. Public code under PolyForm Shield.
 
 ### Agent Memory
 
 - [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+- [pagewhere](https://github.com/mgabr55/pagewhere) - Keeps what you want word for word across cleared conversations, asks you before Claude goes against a clear ban you wrote, and brings the fitting page from your own files. Windows 11, notes stay on your computer. Free for one person; the program inside is closed source, and paid versions are planned.
 
 ### Backend & Architecture
 

@@ -21,6 +21,20 @@
       }
     },
     {
+      "name": "advertised-pay",
+      "source": "./advertised-pay",
+      "description": "Compare advertised pay by country, currency and pay period. Count one-sided offers separately.",
+      "category": "integrations",
+      "tags": [
+        "jobs",
+        "salary",
+        "research"
+      ],
+      "author": {
+        "name": "The Jobs API"
+      }
+    },
+    {
       "name": "frontend-design",
       "source": "./frontend-design",
       "description": "Create distinctive, production-grade interfaces avoiding generic AI aesthetics",

@@ -22,6 +22,11 @@ def summarize(data):
     excluded = 0
     for job in data["jobs"]:
         country = job.get("country") or data.get("country")
+        if not country:
+            countries = {loc["country"] for loc in job.get("locations") or []
+                         if isinstance(loc, dict) and loc.get("country")}
+            if len(countries) == 1:
+                country = countries.pop()
         key = (country, str(job["id"]))
         if key in seen:
             continue

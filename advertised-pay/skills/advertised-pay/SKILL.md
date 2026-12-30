@@ -55,4 +55,4 @@ Two ads provide both bounds. The median lower bound is $26 and the median upper 
 
 Compare posted hourly ranges across store locations, audit missing pay by role, or check whether a proposed range overlaps comparable listings.
 
-Adapted from [The Jobs API salary research skill](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) under MIT.
+Adapted from the [salary research skill](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) by The [Jobs API](https://thejobsapi.com) under MIT.

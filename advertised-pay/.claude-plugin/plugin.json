@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "advertised-pay",
+  "description": "Compare advertised pay by country, currency and pay period. Count one-sided offers separately.",
+  "author": {
+    "name": "The Jobs API"
+  }
+}

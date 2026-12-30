@@ -163,6 +163,8 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 - [agntk](https://github.com/Phoenixrr2113/agntk) - Zero-config AI agent CLI with persistent named agents, 20+ built-in tools, and hardware-aware local model selection.
 - [backlog](https://github.com/backloghq/backlog) - Persistent, cross-session task management. 24 MCP tools for tasks, projects, tags, dependencies, and docs. 7 skills for planning, standups, and handoffs. Event-sourced storage, agent coordination, pure TypeScript. ([Website](https://backloghq.io))
 
+- [phoneonpc-mcp](https://github.com/adanuk231/phoneonpc-mcp) - Control real physical iPhones, iPads, and Android phones directly from Windows 10/11 (39 MCP tools: live screen, taps, multi-finger gestures, apps, typing) with zero Mac, Xcode, WebDriverAgent, or jailbreak. ([Docs](https://phoneonpc.com/claude-iphone-mcp?utm_source=github&utm_medium=awesome_plugins&utm_campaign=composio))
+
 ### Companion & Personality
 
 - [claude-familiar](https://github.com/yaniv-golan/claude-familiar) - Enhance Claude Code's `/buddy` companion with personality, mood, lore, and interactive commands (fortune, roast, haiku, focus timer). Mood shifts automatically on tool success/failure. Extensible — other plugins can layer traits and lore via `"x-familiarExtensions"` in their `plugin.json`.

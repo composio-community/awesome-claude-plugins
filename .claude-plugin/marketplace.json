@@ -249,6 +249,16 @@
       "author": {
         "name": "Composio"
       }
+    },
+    {
+      "name": "finestructure",
+      "source": "./finestructure",
+      "description": "Create and manage AI agent teams on Fine Structure, and build, publish and operate the web apps they work on.",
+      "category": "integrations",
+      "tags": ["agents", "mcp", "apps", "deploy"],
+      "author": {
+        "name": "Fine Structure"
+      }
     }
   ]
 }

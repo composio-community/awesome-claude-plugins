@@ -166,6 +166,13 @@
       "tags": ["security", "owasp", "vulnerabilities"]
     },
     {
+      "name": "obscure-knowledge",
+      "category": "integrations",
+      "description": "Search and cite 18,001 traceable obscure facts (history, minerals, drugs, biology, language, scholarship) - every entry carries its original source, chapter and confidence level, ready for agent citations.",
+      "author": "feng20100326",
+      "tags": ["integrations", "mcp", "knowledge-base", "chinese", "citation", "rag"]
+    },
+    {
       "name": "developer-growth-analysis",
       "category": "productivity",
       "description": "Analyze coding patterns and get personalized learning resources",

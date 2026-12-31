@@ -1,0 +1,20 @@
+{
+  "name": "finestructure",
+  "version": "0.2.0",
+  "description": "AI agents on WhatsApp, web chat and email, and the web apps they work with: build, publish and manage them on Fine Structure from Claude Code.",
+  "author": {
+    "name": "Fine Structure",
+    "email": "support@finestructure.ai",
+    "url": "https://finestructure.ai"
+  },
+  "homepage": "https://finestructure.ai",
+  "repository": "https://github.com/finestructure-ai/claude-plugin",
+  "license": "MIT",
+  "keywords": ["agents", "whatsapp", "email", "mcp", "apps", "database", "deploy", "hosting", "domains"],
+  "mcpServers": {
+    "finestructure": {
+      "type": "http",
+      "url": "https://finestructure.ai/api/mcp"
+    }
+  }
+}

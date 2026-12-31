@@ -1,0 +1,23 @@
+{
+  "name": "superagent-marketplace",
+  "owner": {
+    "name": "Gökhan Çava",
+    "email": "gokhancava@gmail.com",
+    "url": "https://github.com/byjameson"
+  },
+  "plugins": [
+    {
+      "name": "superagent",
+      "source": "./",
+      "description": "SuperAgent for Claude Code: local-first structured memory, lossless archive, and memory/history tools.",
+      "version": "0.1.0",
+      "category": "Developer Tools",
+      "tags": [
+        "memory",
+        "archive",
+        "sqlite",
+        "context"
+      ]
+    }
+  ]
+}

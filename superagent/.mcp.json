@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "superagent": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/dist/adapters/claude/mcp-server.js"
+      ]
+    }
+  }
+}

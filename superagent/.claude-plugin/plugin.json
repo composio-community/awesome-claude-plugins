@@ -1,0 +1,21 @@
+{
+  "name": "superagent",
+  "displayName": "SuperAgent",
+  "version": "0.1.0",
+  "description": "SuperAgent for Claude Code: local-first structured memory, lossless archive, and memory/history tools.",
+  "author": {
+    "name": "Gökhan Çava",
+    "email": "gokhancava@gmail.com",
+    "url": "https://github.com/byjameson"
+  },
+  "homepage": "https://github.com/byjameson/SuperAgent-Claude#readme",
+  "repository": "https://github.com/byjameson/SuperAgent-Claude",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "archive",
+    "sqlite",
+    "claude-code",
+    "superagent"
+  ]
+}

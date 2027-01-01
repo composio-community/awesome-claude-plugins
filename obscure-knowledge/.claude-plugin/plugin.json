@@ -1,0 +1,36 @@
+{
+  "name": "obscure-knowledge",
+  "displayName": "偏门知识志 (Obscure Knowledge)",
+  "version": "2.1.0",
+  "description": "检索并引用 20101 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 1208 个领域分类），每条带原始出处与置信度分档。 Search and cite 20,101 traceable obscure facts (history, minerals, drugs, biology, language, scholarship) - every entry carries its original source, chapter and confidence level, ready for agent citations.",
+  "author": {
+    "name": "feng20100326",
+    "url": "https://github.com/feng20100326"
+  },
+  "homepage": "https://feng20100326.github.io/obscure-knowledge/",
+  "repository": "https://github.com/feng20100326/obscure-knowledge",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "knowledge-base",
+    "chinese",
+    "citation",
+    "provenance",
+    "rag",
+    "reference"
+  ],
+  "mcpServers": {
+    "obscure-knowledge": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/feng20100326/obscure-knowledge-mcp:v2.1.0"
+      ],
+      "env": {
+        "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+      }
+    }
+  }
+}

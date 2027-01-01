@@ -243,7 +243,7 @@
     {
       "name": "obscure-knowledge",
       "source": "./obscure-knowledge",
-      "description": "Search and cite 18,001 traceable obscure facts (history, minerals, drugs, biology, language, scholarship) - every entry carries its original source, chapter and confidence level, ready for agent citations.",
+      "description": "Search and cite 20,101 traceable obscure facts (history, minerals, drugs, biology, language, scholarship) - every entry carries its original source, chapter and confidence level, ready for agent citations.",
       "category": "integrations",
       "tags": ["integrations", "mcp", "knowledge-base", "chinese", "citation", "rag"],
       "author": {"name": "feng20100326"}

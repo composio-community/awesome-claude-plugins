@@ -1,6 +1,6 @@
 # obscure-knowledge (偏门知识志)
 
-A traceable knowledge base for AI agents - 18,001 obscure facts across 1083 subject
+A traceable knowledge base for AI agents - 20,101 obscure facts across 1208 subject
 categories (history, minerals, drugs, biology, language, scholarship, ...).
 Every entry keeps its **original source** (book / chapter / author), a
 **confidence tier** and a citation hint, so an agent can quote it instead of
@@ -27,7 +27,7 @@ Standalone MCP server (Docker, no credentials required - it only reads public
 HTTPS endpoints):
 
 ```bash
-docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:v2.0.0
+docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:v2.1.0
 ```
 
 Plain HTTP endpoints (no install needed):
@@ -45,4 +45,4 @@ Plain HTTP endpoints (no install needed):
   「维基百科中文社区贡献者」 and keep the original `wiki_url`.
 
 Repository: https://github.com/feng20100326/obscure-knowledge
-Official MCP Registry: `io.github.feng20100326/obscure-knowledge` (v2.0.0, active)
+Official MCP Registry: `io.github.feng20100326/obscure-knowledge` (v2.1.0, active)

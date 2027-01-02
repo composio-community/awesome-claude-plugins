@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [synter-mcp-server](https://github.com/Synter-Media-AI/mcp-server) - MIT open-source Universal Ads MCP server and Agent Skill connecting Claude Code to 30+ ad platforms via hosted OAuth 2.1 (`https://mcp.synterai.com`) or local stdio (`npx -y @synterai/mcp-server@latest`), with 15 zero-account marketing audit tools, $0 own-account reads, and approval-gated campaign operations.
 
 ### Frontend & Design
 

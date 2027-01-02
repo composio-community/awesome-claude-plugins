@@ -100,6 +100,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 - [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 - [kaggle-skill](https://github.com/shepsci/kaggle-skill) - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+- [birchseek](https://github.com/birchseek/agent-plugin) - SEO articles for your own site, with each factual claim checked against a page BirchSeek fetched. You approve the topic, brief, draft and publish steps from Claude Code, and it publishes as a GitHub pull request or to WordPress, Webflow, Shopify and other CMSs. Paid plans from $79/mo. ([Website](https://birchseek.com))
 
 ### Frontend & Design
 
